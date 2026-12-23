@@ -1,0 +1,306 @@
+{
+  "arms": {
+    "baseline": {
+      "datasets": {
+        "DEPS_DEV_V1": {
+          "macro_headroom_pp": 8.333333333333334,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "questions": 2,
+          "questions_at_zero": 2,
+          "trials": 10
+        },
+        "GITHUB_REPOS": {
+          "macro_headroom_pp": 6.25,
+          "pass_at_1": 0.25,
+          "passed": 5,
+          "questions": 4,
+          "questions_at_zero": 3,
+          "trials": 20
+        },
+        "PANCANCER_ATLAS": {
+          "macro_headroom_pp": 8.333333333333334,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "questions": 3,
+          "questions_at_zero": 3,
+          "trials": 15
+        },
+        "PATENTS": {
+          "macro_headroom_pp": 8.333333333333334,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "questions": 3,
+          "questions_at_zero": 3,
+          "trials": 15
+        },
+        "agnews": {
+          "macro_headroom_pp": 8.333333333333334,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "questions": 4,
+          "questions_at_zero": 4,
+          "trials": 20
+        },
+        "bookreview": {
+          "macro_headroom_pp": 6.666666666666667,
+          "pass_at_1": 0.2,
+          "passed": 3,
+          "questions": 3,
+          "questions_at_zero": 2,
+          "trials": 15
+        },
+        "crmarenapro": {
+          "macro_headroom_pp": 3.8461538461538463,
+          "pass_at_1": 0.5384615384615384,
+          "passed": 35,
+          "questions": 13,
+          "questions_at_zero": 4,
+          "trials": 65
+        },
+        "googlelocal": {
+          "macro_headroom_pp": 5.833333333333333,
+          "pass_at_1": 0.3,
+          "passed": 6,
+          "questions": 4,
+          "questions_at_zero": 2,
+          "trials": 20
+        },
+        "music_brainz_20k": {
+          "macro_headroom_pp": 5.0,
+          "pass_at_1": 0.4,
+          "passed": 6,
+          "questions": 3,
+          "questions_at_zero": 1,
+          "trials": 15
+        },
+        "stockindex": {
+          "macro_headroom_pp": 1.111111111111111,
+          "pass_at_1": 0.8666666666666667,
+          "passed": 13,
+          "questions": 3,
+          "questions_at_zero": 0,
+          "trials": 15
+        },
+        "stockmarket": {
+          "macro_headroom_pp": 6.666666666666667,
+          "pass_at_1": 0.2,
+          "passed": 5,
+          "questions": 5,
+          "questions_at_zero": 4,
+          "trials": 25
+        },
+        "yelp": {
+          "macro_headroom_pp": 6.904761904761904,
+          "pass_at_1": 0.17142857142857143,
+          "passed": 6,
+          "questions": 7,
+          "questions_at_zero": 5,
+          "trials": 35
+        }
+      },
+      "macro_if_all_previously_passing_questions_always_pass": 0.32733516483516484,
+      "macro_pass_at_1": 0.24387973137973137,
+      "matched_trace_answers": 270,
+      "mongo_calls": {
+        "exact_alias_fields": 52,
+        "structurally_compatible_after_rename": 51,
+        "wrapper_rejected": 56
+      },
+      "passed": 79,
+      "questions_by_number_of_passes": {
+        "0": 33,
+        "1": 4,
+        "2": 0,
+        "3": 4,
+        "4": 2,
+        "5": 11
+      },
+      "trace_signal_episodes": {
+        "compute_nonzero_exit": {
+          "failed": 54,
+          "passed": 5
+        },
+        "empty_query_result": {
+          "failed": 44,
+          "passed": 15
+        },
+        "mongo_structurally_compatible_after_rename": {
+          "failed": 33,
+          "passed": 4
+        },
+        "mongo_wrapper_includes_aggregate": {
+          "failed": 34,
+          "passed": 4
+        },
+        "reserved_final_turn": {
+          "failed": 67,
+          "passed": 2
+        },
+        "row_limit": {
+          "failed": 38
+        },
+        "tool_error": {
+          "failed": 128,
+          "passed": 23
+        }
+      },
+      "trials": 270
+    },
+    "catalog": {
+      "datasets": {
+        "DEPS_DEV_V1": {
+          "macro_headroom_pp": 8.333333333333334,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "questions": 2,
+          "questions_at_zero": 2,
+          "trials": 10
+        },
+        "GITHUB_REPOS": {
+          "macro_headroom_pp": 5.833333333333333,
+          "pass_at_1": 0.3,
+          "passed": 6,
+          "questions": 4,
+          "questions_at_zero": 2,
+          "trials": 20
+        },
+        "PANCANCER_ATLAS": {
+          "macro_headroom_pp": 8.333333333333334,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "questions": 3,
+          "questions_at_zero": 3,
+          "trials": 15
+        },
+        "PATENTS": {
+          "macro_headroom_pp": 8.333333333333334,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "questions": 3,
+          "questions_at_zero": 3,
+          "trials": 15
+        },
+        "agnews": {
+          "macro_headroom_pp": 7.916666666666667,
+          "pass_at_1": 0.05,
+          "passed": 1,
+          "questions": 4,
+          "questions_at_zero": 3,
+          "trials": 20
+        },
+        "bookreview": {
+          "macro_headroom_pp": 5.555555555555556,
+          "pass_at_1": 0.3333333333333333,
+          "passed": 5,
+          "questions": 3,
+          "questions_at_zero": 1,
+          "trials": 15
+        },
+        "crmarenapro": {
+          "macro_headroom_pp": 3.974358974358974,
+          "pass_at_1": 0.5230769230769231,
+          "passed": 34,
+          "questions": 13,
+          "questions_at_zero": 3,
+          "trials": 65
+        },
+        "googlelocal": {
+          "macro_headroom_pp": 5.0,
+          "pass_at_1": 0.4,
+          "passed": 8,
+          "questions": 4,
+          "questions_at_zero": 2,
+          "trials": 20
+        },
+        "music_brainz_20k": {
+          "macro_headroom_pp": 4.444444444444445,
+          "pass_at_1": 0.4666666666666667,
+          "passed": 7,
+          "questions": 3,
+          "questions_at_zero": 1,
+          "trials": 15
+        },
+        "stockindex": {
+          "macro_headroom_pp": 1.111111111111111,
+          "pass_at_1": 0.8666666666666667,
+          "passed": 13,
+          "questions": 3,
+          "questions_at_zero": 0,
+          "trials": 15
+        },
+        "stockmarket": {
+          "macro_headroom_pp": 6.666666666666667,
+          "pass_at_1": 0.2,
+          "passed": 5,
+          "questions": 5,
+          "questions_at_zero": 4,
+          "trials": 25
+        },
+        "yelp": {
+          "macro_headroom_pp": 7.3809523809523805,
+          "pass_at_1": 0.11428571428571428,
+          "passed": 4,
+          "questions": 7,
+          "questions_at_zero": 5,
+          "trials": 35
+        }
+      },
+      "macro_if_all_previously_passing_questions_always_pass": 0.4031898656898657,
+      "macro_pass_at_1": 0.27116910866910865,
+      "matched_trace_answers": 270,
+      "mongo_calls": {
+        "exact_alias_fields": 61,
+        "structurally_compatible_after_rename": 60,
+        "wrapper_rejected": 64
+      },
+      "passed": 83,
+      "questions_by_number_of_passes": {
+        "0": 29,
+        "1": 6,
+        "2": 2,
+        "3": 4,
+        "4": 4,
+        "5": 9
+      },
+      "trace_signal_episodes": {
+        "compute_nonzero_exit": {
+          "failed": 45,
+          "passed": 11
+        },
+        "empty_query_result": {
+          "failed": 61,
+          "passed": 14
+        },
+        "mongo_structurally_compatible_after_rename": {
+          "failed": 36,
+          "passed": 4
+        },
+        "mongo_wrapper_includes_aggregate": {
+          "failed": 38,
+          "passed": 4
+        },
+        "reserved_final_turn": {
+          "failed": 78,
+          "passed": 5
+        },
+        "row_limit": {
+          "failed": 33,
+          "passed": 2
+        },
+        "tool_error": {
+          "failed": 133,
+          "passed": 26
+        }
+      },
+      "trials": 270
+    }
+  },
+  "benchmark_revision": "bf0751f801daf90ccf8bcc2b7910313a5e66e4f6",
+  "paired": {
+    "baseline_only": 13,
+    "both_failed": 174,
+    "both_passed": 66,
+    "catalog_only": 17
+  }
+}

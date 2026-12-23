@@ -1,0 +1,7 @@
+# Inference dependencies observed in the run's Python 3.12.16 environment.
+duckdb==1.3.1
+openai==2.9.0
+psycopg[binary]==3.3.10
+pymongo==4.13.2
+PyYAML==6.0.2
+sqlglot==28.3.0

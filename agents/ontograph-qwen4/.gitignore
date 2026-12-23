@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+upstream/
+candidate/
+models/
+catalogs/
+run-v3/
+pilot-v3/
+*.key
+*.env
+ready-*
+database-secrets.json
+local-databases.json

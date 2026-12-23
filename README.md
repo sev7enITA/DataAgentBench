@@ -1,5 +1,7 @@
 # DAB: Data Agent Benchmark
 
+This research branch includes the [published OnToGraPh Qwen4 runner, prompts, configuration and trace analysis](agents/ontograph-qwen4/README.md).
+
 > [!NOTE]
 > **We no longer accept submissions that are tuned to the benchmark. Full details will be provided in the next version of DAB.**
 
