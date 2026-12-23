@@ -1,0 +1,86 @@
+{
+  "answer_tokens": 2500,
+  "catalog_engine_sources_sha256": "f998296dc6544cc0565b4d6cd8c711c5e267536fa43570a2186bc9aed8c794fa",
+  "catalog_release_sha256": {
+    "depots": "ea7de408bcb0ebca45a2c38624e9a9f836974a9224a5422fd9706d5e6c961eeb",
+    "dock": "77fc950bd406e3017356cd3f0a95e6a83c1bcaf7c7c6235bdd13121a4da68abe",
+    "gauges": "b8854e94d1e3424b3bf3f7c5acdcd7e2f54eb326906069787df7664ee3ce50db",
+    "tide": "ae0de7cc29163f619b4a5215670c2120dc82778bacecb2c941af68e3587b003d"
+  },
+  "duckdb_version": "1.3.1",
+  "inputs": {
+    "depots": {
+      "description_sha256": "80fa7c7b39cb4ab67a18922b1be26269ec9b021e948f0ad9252af801e6754a8f",
+      "fixture_sha256": "fc55574469d94c56ead646aa35fd02c78c9c07e03d9b0bb4696d9e8cea679342",
+      "question_sha256": "6fa339f79efe66acc8fe306bd1e70ebfe1939e79eaf8b4f216c213441c5eaba0"
+    },
+    "dock": {
+      "description_sha256": "f322708436c64bd4f5302fc1438389f8f776e1e1af6a977eb7cb528184e599c4",
+      "fixture_sha256": "bd03b3e8a94986fa02ab0dacca004f8c1be7a16ac7e7e0ef55b5bdffd5ef434d",
+      "question_sha256": "66db7a3fb654098c530440cabb7f7c5b5e8a01d70f063adc6367283f0bc1201b"
+    },
+    "gauges": {
+      "description_sha256": "b243fdeaa67c02bc321c269565c33b3f3c65b45995f9e9e19914f43ffe3d45aa",
+      "fixture_sha256": "4c94ca8a2dad219f5575f5d1a554014a64f3149d7bbdd97d2ecf1a55ac92a035",
+      "question_sha256": "2df4040b162eb916ee0a6e6dd406498e7968e06dd12aa350b0bee1106617ce0e"
+    },
+    "tide": {
+      "description_sha256": "815b862008dd4ecfef3af7e0d7998e136f01ef9ad92f166a1f9e979fc61bce5a",
+      "fixture_sha256": "4a94c2f5dbd716780c6044ee7bf7c4f6d86082f4fa60a369ef563c59f02fd371",
+      "question_sha256": "8597f16702aa2c873336ddd19af4e25e921a551e7e3007ad918483ea9251ae51"
+    }
+  },
+  "lookup_tokens": 512,
+  "matched_seed_bases": [
+    20261222,
+    20261235
+  ],
+  "max_tool_turns": 12,
+  "model": "qwen4-35b-a3b-q4-k-m",
+  "model_repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+  "model_revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+  "mongo_version": "8.2.1",
+  "reasoning_budget_per_call": 160,
+  "seeds_increment_by_turn": true,
+  "source_sha256": {
+    "adapter.py": "0949f7f2614b0c717bfaf02714d305a209cec9d5330fa052b74bfcabca99dac7",
+    "compare_candidate.py": "5acb633cf1c83e9b7833c749c3a03a55291c0062f013af4ea5c2fa1a348e5fef",
+    "duckdb_v3.py": "7a4e78dc991822d51b8eeeec141bd89d9170069fa4b417ad5e5c3e0838fc6027",
+    "fresh_qwen.py": "4877317b598ac04a409378e3925f18ce2f38d6ae43c73ca7169f0ef01b259218",
+    "mongo_alias.py": "8ae2afdc7aebac3e16db58b1f96f075e9150056a832db89109f8397746a589c4",
+    "reference_batch.py": "58c5dbaa72d80ea803645c74f526f3e632208d8b7001f9d5bf338e693ca8e20f",
+    "run.py": "ccf2813d053ae59b789b6ddd77b07e88d2587f727a0390103c82998e2fb7ce96",
+    "run_candidate.py": "0eda9f0e4d6b7efdee722b4d9333628ddbce67ce886acc6ec338792e1add21d2",
+    "run_v2.py": "c9765bc04947d0511e297ebe0620cda7ebd0dfc79898cae313af32a17a3fa383",
+    "run_v3.py": "17bd44da202a8f7f7533e4f1c45b80204428a081f4f5595af422d4529cd3ef8e",
+    "test_mongo_alias.py": "c0ae26a95e9b758b0bf56bb954404318789b34469490e43db2bcc4538f65eefc"
+  },
+  "sqlite_version": "3.53.1",
+  "suite": "fresh synthetic analytic questions v1",
+  "temperature": 0.1,
+  "tool_tokens": 950,
+  "variants_by_question": {
+    "depots": [
+      "control",
+      "batch"
+    ],
+    "dock": [
+      "control",
+      "mongo"
+    ],
+    "gauges": [
+      "control",
+      "batch"
+    ],
+    "tide": [
+      "control",
+      "mongo"
+    ]
+  },
+  "weight_sha256_by_shard": {
+    "1": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+    "2": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+    "3": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+  },
+  "workers": 8
+}

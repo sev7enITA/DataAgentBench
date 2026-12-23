@@ -1,0 +1,612 @@
+{
+  "ablations": {
+    "batch": {
+      "candidate_correct_without_extension": 2,
+      "candidate_early_correct_without_extension": 2,
+      "candidate_passes": 4,
+      "control_passes": 4,
+      "paired_gains": 0,
+      "paired_losses": 0,
+      "pairs": 4
+    },
+    "mongo": {
+      "candidate_correct_without_extension": 0,
+      "candidate_early_correct_without_extension": 0,
+      "candidate_passes": 4,
+      "control_passes": 4,
+      "paired_gains": 0,
+      "paired_losses": 0,
+      "pairs": 4
+    }
+  },
+  "configuration_sha256": "3d85fda57f48c1589d378b6ee499ac7e78d79f6bc40c291bccc4a91c6345fd82",
+  "episodes": [
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 2
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 1,
+          "completed": 0,
+          "errors": 1,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 3,
+      "completion_tokens": 585,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 1,
+      "extension_successes": 0,
+      "model_calls": 4,
+      "passed": true,
+      "prompt_tokens": 2933,
+      "question": "dock",
+      "tool_turns": 3,
+      "trace_sha256": "0d8c672ded2d4bac961fd65dfe77d2f5c3d0e8580cdfd7dc5c7fc5c2244d268d",
+      "trial": 0,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 1
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 1,
+          "completed": 1,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 2,
+      "completion_tokens": 284,
+      "correct_without_extension": false,
+      "early_correct_without_extension": false,
+      "extension_attempts": 1,
+      "extension_successes": 1,
+      "model_calls": 3,
+      "passed": true,
+      "prompt_tokens": 1951,
+      "question": "dock",
+      "tool_turns": 2,
+      "trace_sha256": "76ce1c00378dcb6d9a7a78337a3a2861a7b4d6625e618ffe41ec5ee981bbce9f",
+      "trial": 0,
+      "variant": "mongo"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 2
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 1,
+          "completed": 1,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 3,
+      "completion_tokens": 350,
+      "correct_without_extension": false,
+      "early_correct_without_extension": false,
+      "extension_attempts": 1,
+      "extension_successes": 1,
+      "model_calls": 4,
+      "passed": true,
+      "prompt_tokens": 2941,
+      "question": "dock",
+      "tool_turns": 3,
+      "trace_sha256": "2ce1ee04de87417dacf0c86973f33cc431925ce743ec504ec90cfe65cd6edb62",
+      "trial": 1,
+      "variant": "mongo"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 3
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 1,
+          "completed": 0,
+          "errors": 1,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 4,
+      "completion_tokens": 624,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 1,
+      "extension_successes": 0,
+      "model_calls": 5,
+      "passed": true,
+      "prompt_tokens": 4230,
+      "question": "dock",
+      "tool_turns": 4,
+      "trace_sha256": "3d98d88c777652b9a486a4336ca0861866cf57e650ccfa173ee37aaced5b3c16",
+      "trial": 1,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 2
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 1,
+          "completed": 1,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 3,
+      "completion_tokens": 394,
+      "correct_without_extension": false,
+      "early_correct_without_extension": false,
+      "extension_attempts": 1,
+      "extension_successes": 1,
+      "model_calls": 4,
+      "passed": true,
+      "prompt_tokens": 2918,
+      "question": "tide",
+      "tool_turns": 3,
+      "trace_sha256": "e28ea2910481682d9c0c02e472649344a110d35e78e216098379558d16986ee6",
+      "trial": 0,
+      "variant": "mongo"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 3
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 1,
+          "completed": 0,
+          "errors": 1,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 4,
+      "completion_tokens": 638,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 1,
+      "extension_successes": 0,
+      "model_calls": 5,
+      "passed": true,
+      "prompt_tokens": 4068,
+      "question": "tide",
+      "tool_turns": 4,
+      "trace_sha256": "81f27ee6f49d6a27f8eef75341053c5cc47841a1c2d9e9593a9c8fc5ae988aca",
+      "trial": 0,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 3
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 1,
+          "completed": 0,
+          "errors": 1,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 4,
+      "completion_tokens": 602,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 1,
+      "extension_successes": 0,
+      "model_calls": 5,
+      "passed": true,
+      "prompt_tokens": 3739,
+      "question": "tide",
+      "tool_turns": 4,
+      "trace_sha256": "7093bdd29e7d87b4287e113fa474594999d071d54cc856280a41a02adab666fe",
+      "trial": 1,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "mongo": 2
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 2,
+          "completed": 2,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 3,
+      "completion_tokens": 413,
+      "correct_without_extension": false,
+      "early_correct_without_extension": false,
+      "extension_attempts": 2,
+      "extension_successes": 2,
+      "model_calls": 4,
+      "passed": true,
+      "prompt_tokens": 2931,
+      "question": "tide",
+      "tool_turns": 3,
+      "trace_sha256": "c7a26a49ed1364fb9a8bfd1b7db76ee22306041be0a8ffcaad8e8116b38e3ae0",
+      "trial": 1,
+      "variant": "mongo"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "compute": 1,
+        "sql": 4
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 6,
+      "completion_tokens": 1033,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 0,
+      "extension_successes": 0,
+      "model_calls": 7,
+      "passed": true,
+      "prompt_tokens": 6561,
+      "question": "depots",
+      "tool_turns": 6,
+      "trace_sha256": "72313ab1dc747c2be00a93053ef9360dbad4d23c23bcf7949b63b043f3393669",
+      "trial": 0,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "compute": 4,
+        "reference_batch": 2,
+        "sql": 5
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 2,
+          "catalog_queries": 4,
+          "completed": 2,
+          "data_queries": 2,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 12,
+      "completion_tokens": 2292,
+      "correct_without_extension": false,
+      "early_correct_without_extension": false,
+      "extension_attempts": 2,
+      "extension_successes": 2,
+      "model_calls": 13,
+      "passed": true,
+      "prompt_tokens": 18062,
+      "question": "depots",
+      "tool_turns": 12,
+      "trace_sha256": "528d56f598cb25793537917116a59b24f0d5e4d623a24b5a99ccc13d291e5ad5",
+      "trial": 0,
+      "variant": "batch"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "compute": 3,
+        "reference_batch": 1,
+        "schema": 1,
+        "sql": 5
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 1,
+          "catalog_queries": 2,
+          "completed": 1,
+          "data_queries": 1,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 11,
+      "completion_tokens": 2019,
+      "correct_without_extension": false,
+      "early_correct_without_extension": false,
+      "extension_attempts": 1,
+      "extension_successes": 1,
+      "model_calls": 12,
+      "passed": true,
+      "prompt_tokens": 15843,
+      "question": "depots",
+      "tool_turns": 11,
+      "trace_sha256": "0ff37e576259cf70b56b500cd34e871e50a6725827926e0a2e2fb0aedf209290",
+      "trial": 1,
+      "variant": "batch"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "compute": 1,
+        "sql": 4
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 6,
+      "completion_tokens": 908,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 0,
+      "extension_successes": 0,
+      "model_calls": 7,
+      "passed": true,
+      "prompt_tokens": 6253,
+      "question": "depots",
+      "tool_turns": 6,
+      "trace_sha256": "6c6ad7c2d4715a060492dcd5e2d702d89506e602cb926f43fd24531d9578d0d1",
+      "trial": 1,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "sql": 9
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 10,
+      "completion_tokens": 1748,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 0,
+      "extension_successes": 0,
+      "model_calls": 11,
+      "passed": true,
+      "prompt_tokens": 14870,
+      "question": "gauges",
+      "tool_turns": 10,
+      "trace_sha256": "a7921e16de71d527e6df587cf90d4284c1bc347634b3652d75e1989ff2f22187",
+      "trial": 0,
+      "variant": "batch"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "compute": 1,
+        "schema": 1,
+        "sql": 3
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 6,
+      "completion_tokens": 1205,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 0,
+      "extension_successes": 0,
+      "model_calls": 7,
+      "passed": true,
+      "prompt_tokens": 8427,
+      "question": "gauges",
+      "tool_turns": 6,
+      "trace_sha256": "fe4ea100970e7aa2ec1dc2048efdbc0b5be57540092e49e592c52acc12298189",
+      "trial": 0,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "sql": 6
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 7,
+      "completion_tokens": 1143,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 0,
+      "extension_successes": 0,
+      "model_calls": 8,
+      "passed": true,
+      "prompt_tokens": 7746,
+      "question": "gauges",
+      "tool_turns": 7,
+      "trace_sha256": "d2fd57a95ce142c764e987746f1c400baa2f9d31ce14fd7094a1845fc3ea647c",
+      "trial": 1,
+      "variant": "control"
+    },
+    {
+      "action_histogram": {
+        "catalog": 1,
+        "compute": 2,
+        "schema": 1,
+        "sql": 2
+      },
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "answer_turn": 6,
+      "completion_tokens": 1172,
+      "correct_without_extension": true,
+      "early_correct_without_extension": true,
+      "extension_attempts": 0,
+      "extension_successes": 0,
+      "model_calls": 7,
+      "passed": true,
+      "prompt_tokens": 11278,
+      "question": "gauges",
+      "tool_turns": 6,
+      "trace_sha256": "51ab71ea50dd38fda6f38a8a7c8de3976e16fb5c733d2a1d1a9dfb019afd8a11",
+      "trial": 1,
+      "variant": "batch"
+    }
+  ]
+}

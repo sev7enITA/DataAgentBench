@@ -11,3 +11,19 @@ pilot-v3/
 ready-*
 database-secrets.json
 local-databases.json
+
+# Explicit public exports from the paired tool evaluation.
+/results/*
+!/results/
+/results/tools-v1/*
+!/results/tools-v1/
+!/results/tools-v1/README.md
+!/results/tools-v1/comparison.md
+!/results/tools-v1/comparison.json
+!/results/tools-v1/trial-metrics.json
+!/results/tools-v1/candidate-answers.json
+!/results/tools-v1/candidate-configuration.json
+!/results/tools-v1/fresh-questions.json
+!/results/tools-v1/fresh-questions.md
+!/results/tools-v1/fresh-configuration.json
+!/results/tools-v1/environment-verification.json
