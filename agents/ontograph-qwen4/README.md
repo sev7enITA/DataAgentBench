@@ -6,6 +6,8 @@ The five source files listed under `source_sha256` in [configuration.json](confi
 
 [Published results and traces](https://openontograph.org/research/dataagentbench/) · [DataAgentBench revision](https://github.com/ucbepic/DataAgentBench/tree/bf0751f801daf90ccf8bcc2b7910313a5e66e4f6) · [OnToGraPh revision](https://github.com/sev7enITA/OntoGraph/tree/5f668c46f4aee0d19cc0cf2c2194097fcdba8aba)
 
+The follow-up [MongoDB and cross-database tool experiment](TOOL-EXPERIMENT.md) uses this run as its frozen comparator.
+
 ## Study the results without running the model
 
 Read the [trace findings and correction priorities](analysis/trace-findings-qwen4.md) and the [comparison with leaderboard leaders](analysis/leader-comparison-qwen4.md). The [offline replay output](analysis/replay.json) contains the underlying counts. To reproduce them from this directory, check out the official benchmark at the revision above in `upstream/` and run the following command against the submission files included on this branch. The replay scores the archived final answers and reads tool events without executing model-supplied code or downloading model weights.

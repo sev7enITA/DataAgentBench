@@ -1,0 +1,31 @@
+{
+  "benchmark_questions_used": 0,
+  "fixture_seeds": [
+    2,
+    9,
+    17
+  ],
+  "historical_alias_rejections_verified": 15,
+  "inference_calls": 0,
+  "matched_negative_validation_checks": 6,
+  "mongo_version": "8.2.1",
+  "native_find_checks": 3,
+  "passed_against_python_oracle": {
+    "candidate_alias": 15,
+    "candidate_canonical": 15,
+    "historical_alias": 0,
+    "historical_canonical": 15
+  },
+  "passing_pairs_per_question": {
+    "empty_result": 3,
+    "high_quantity_open_count": 3,
+    "ordered_ids_retention_limit": 3,
+    "two_most_frequent_subjects": 3,
+    "weekly_quantity_by_branch": 3
+  },
+  "passthrough_string_checks": 8,
+  "question_fixture_pairs": 15,
+  "questions": 5,
+  "server_mode": "disposable loopback mongod",
+  "suite": "synthetic library Mongo aggregation tasks"
+}
