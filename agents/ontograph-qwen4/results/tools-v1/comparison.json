@@ -1,0 +1,744 @@
+{
+  "benchmark_revision": "bf0751f801daf90ccf8bcc2b7910313a5e66e4f6",
+  "cohort": {
+    "datasets": 12,
+    "questions": 54,
+    "trials": 270
+  },
+  "historical_artifacts": {
+    "catalog.json": "35617833ad39d91c060666128b4ea9f17db93508d0a0c58a4453398cd581f19e",
+    "catalog_traces.tar.gz": "70f943e5bd4590d3f34bdbd060ecd83d9e5a8fef5af5b63fb50b5ce1839718af",
+    "comparison.json": "a3dd04cbebd14ee71a2ff985d26f1e0554951d9b2b15c1f50a15657c1b902882"
+  },
+  "candidate_variant": "combined",
+  "candidate_source_sha256": {
+    "run_candidate.py": "0eda9f0e4d6b7efdee722b4d9333628ddbce67ce886acc6ec338792e1add21d2",
+    "reference_batch.py": "58c5dbaa72d80ea803645c74f526f3e632208d8b7001f9d5bf338e693ca8e20f",
+    "mongo_alias.py": "8ae2afdc7aebac3e16db58b1f96f075e9150056a832db89109f8397746a589c4"
+  },
+  "candidate_manifest_sha256": "620f196c395a8b141a8439fab4534c3138c4dff14da679ca7f30c3056968bf1b",
+  "matched_configuration_fields": [
+    "benchmark_revision",
+    "catalog_engine",
+    "model",
+    "model_repo",
+    "model_revision",
+    "model_weights_sha256",
+    "reasoning_budget_per_call",
+    "official_hints",
+    "tasks",
+    "repetitions",
+    "max_tool_turns",
+    "lookup_tokens",
+    "tool_tokens",
+    "answer_tokens",
+    "temperature",
+    "duckdb_timeout_seconds",
+    "input_sha256"
+  ],
+  "candidate_incomplete_attempts": 1,
+  "macro": {
+    "historical": 0.27116910866910865,
+    "candidate": 0.2551648351648352,
+    "delta_pp": -1.600427350427347
+  },
+  "overall": {
+    "trials": 270,
+    "historical_passed": 83,
+    "candidate_passed": 79,
+    "historical_pass_at_1": 0.3074074074074074,
+    "candidate_pass_at_1": 0.29259259259259257,
+    "gains": 19,
+    "losses": 23
+  },
+  "datasets": {
+    "DEPS_DEV_V1": {
+      "trials": 10,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "delta_macro_pp": 0.0
+    },
+    "GITHUB_REPOS": {
+      "trials": 20,
+      "historical_passed": 6,
+      "candidate_passed": 4,
+      "historical_pass_at_1": 0.3,
+      "candidate_pass_at_1": 0.2,
+      "gains": 1,
+      "losses": 3,
+      "delta_macro_pp": -0.8333333333333331
+    },
+    "PANCANCER_ATLAS": {
+      "trials": 15,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "delta_macro_pp": 0.0
+    },
+    "PATENTS": {
+      "trials": 15,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "delta_macro_pp": 0.0
+    },
+    "agnews": {
+      "trials": 20,
+      "historical_passed": 1,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.05,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 1,
+      "delta_macro_pp": -0.4166666666666667
+    },
+    "bookreview": {
+      "trials": 15,
+      "historical_passed": 5,
+      "candidate_passed": 7,
+      "historical_pass_at_1": 0.3333333333333333,
+      "candidate_pass_at_1": 0.4666666666666667,
+      "gains": 4,
+      "losses": 2,
+      "delta_macro_pp": 1.1111111111111114
+    },
+    "crmarenapro": {
+      "trials": 65,
+      "historical_passed": 34,
+      "candidate_passed": 33,
+      "historical_pass_at_1": 0.5230769230769231,
+      "candidate_pass_at_1": 0.5076923076923077,
+      "gains": 7,
+      "losses": 8,
+      "delta_macro_pp": -0.12820512820512867
+    },
+    "googlelocal": {
+      "trials": 20,
+      "historical_passed": 8,
+      "candidate_passed": 8,
+      "historical_pass_at_1": 0.4,
+      "candidate_pass_at_1": 0.4,
+      "gains": 2,
+      "losses": 2,
+      "delta_macro_pp": 0.0
+    },
+    "music_brainz_20k": {
+      "trials": 15,
+      "historical_passed": 7,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 0.4666666666666667,
+      "candidate_pass_at_1": 0.3333333333333333,
+      "gains": 0,
+      "losses": 2,
+      "delta_macro_pp": -1.1111111111111114
+    },
+    "stockindex": {
+      "trials": 15,
+      "historical_passed": 13,
+      "candidate_passed": 12,
+      "historical_pass_at_1": 0.8666666666666667,
+      "candidate_pass_at_1": 0.8,
+      "gains": 2,
+      "losses": 3,
+      "delta_macro_pp": -0.5555555555555555
+    },
+    "stockmarket": {
+      "trials": 25,
+      "historical_passed": 5,
+      "candidate_passed": 6,
+      "historical_pass_at_1": 0.2,
+      "candidate_pass_at_1": 0.24,
+      "gains": 1,
+      "losses": 0,
+      "delta_macro_pp": 0.3333333333333332
+    },
+    "yelp": {
+      "trials": 35,
+      "historical_passed": 4,
+      "candidate_passed": 4,
+      "historical_pass_at_1": 0.11428571428571428,
+      "candidate_pass_at_1": 0.11428571428571428,
+      "gains": 2,
+      "losses": 2,
+      "delta_macro_pp": 0.0
+    }
+  },
+  "questions": {
+    "DEPS_DEV_V1/query1": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "DEPS_DEV_V1/query2": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "GITHUB_REPOS/query1": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "GITHUB_REPOS/query2": {
+      "trials": 5,
+      "historical_passed": 2,
+      "candidate_passed": 1,
+      "historical_pass_at_1": 0.4,
+      "candidate_pass_at_1": 0.2,
+      "gains": 0,
+      "losses": 1
+    },
+    "GITHUB_REPOS/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "GITHUB_REPOS/query4": {
+      "trials": 5,
+      "historical_passed": 4,
+      "candidate_passed": 3,
+      "historical_pass_at_1": 0.8,
+      "candidate_pass_at_1": 0.6,
+      "gains": 1,
+      "losses": 2
+    },
+    "PANCANCER_ATLAS/query1": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "PANCANCER_ATLAS/query2": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "PANCANCER_ATLAS/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "PATENTS/query1": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "PATENTS/query2": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "PATENTS/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "agnews/query1": {
+      "trials": 5,
+      "historical_passed": 1,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.2,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 1
+    },
+    "agnews/query2": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "agnews/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "agnews/query4": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bookreview/query1": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bookreview/query2": {
+      "trials": 5,
+      "historical_passed": 1,
+      "candidate_passed": 3,
+      "historical_pass_at_1": 0.2,
+      "candidate_pass_at_1": 0.6,
+      "gains": 3,
+      "losses": 1
+    },
+    "bookreview/query3": {
+      "trials": 5,
+      "historical_passed": 4,
+      "candidate_passed": 4,
+      "historical_pass_at_1": 0.8,
+      "candidate_pass_at_1": 0.8,
+      "gains": 1,
+      "losses": 1
+    },
+    "crmarenapro/query1": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "crmarenapro/query10": {
+      "trials": 5,
+      "historical_passed": 1,
+      "candidate_passed": 2,
+      "historical_pass_at_1": 0.2,
+      "candidate_pass_at_1": 0.4,
+      "gains": 2,
+      "losses": 1
+    },
+    "crmarenapro/query11": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "crmarenapro/query12": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "crmarenapro/query13": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "crmarenapro/query2": {
+      "trials": 5,
+      "historical_passed": 4,
+      "candidate_passed": 2,
+      "historical_pass_at_1": 0.8,
+      "candidate_pass_at_1": 0.4,
+      "gains": 1,
+      "losses": 3
+    },
+    "crmarenapro/query3": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "crmarenapro/query4": {
+      "trials": 5,
+      "historical_passed": 4,
+      "candidate_passed": 4,
+      "historical_pass_at_1": 0.8,
+      "candidate_pass_at_1": 0.8,
+      "gains": 1,
+      "losses": 1
+    },
+    "crmarenapro/query5": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "crmarenapro/query6": {
+      "trials": 5,
+      "historical_passed": 3,
+      "candidate_passed": 3,
+      "historical_pass_at_1": 0.6,
+      "candidate_pass_at_1": 0.6,
+      "gains": 1,
+      "losses": 1
+    },
+    "crmarenapro/query7": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "crmarenapro/query8": {
+      "trials": 5,
+      "historical_passed": 1,
+      "candidate_passed": 1,
+      "historical_pass_at_1": 0.2,
+      "candidate_pass_at_1": 0.2,
+      "gains": 1,
+      "losses": 1
+    },
+    "crmarenapro/query9": {
+      "trials": 5,
+      "historical_passed": 1,
+      "candidate_passed": 1,
+      "historical_pass_at_1": 0.2,
+      "candidate_pass_at_1": 0.2,
+      "gains": 1,
+      "losses": 1
+    },
+    "googlelocal/query1": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "googlelocal/query2": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "googlelocal/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 1,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.2,
+      "gains": 1,
+      "losses": 0
+    },
+    "googlelocal/query4": {
+      "trials": 5,
+      "historical_passed": 3,
+      "candidate_passed": 2,
+      "historical_pass_at_1": 0.6,
+      "candidate_pass_at_1": 0.4,
+      "gains": 1,
+      "losses": 2
+    },
+    "music_brainz_20k/query1": {
+      "trials": 5,
+      "historical_passed": 2,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.4,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 2
+    },
+    "music_brainz_20k/query2": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "music_brainz_20k/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "stockindex/query1": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "stockindex/query2": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "stockindex/query3": {
+      "trials": 5,
+      "historical_passed": 3,
+      "candidate_passed": 2,
+      "historical_pass_at_1": 0.6,
+      "candidate_pass_at_1": 0.4,
+      "gains": 2,
+      "losses": 3
+    },
+    "stockmarket/query1": {
+      "trials": 5,
+      "historical_passed": 5,
+      "candidate_passed": 5,
+      "historical_pass_at_1": 1.0,
+      "candidate_pass_at_1": 1.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "stockmarket/query2": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "stockmarket/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 1,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.2,
+      "gains": 1,
+      "losses": 0
+    },
+    "stockmarket/query4": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "stockmarket/query5": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "yelp/query1": {
+      "trials": 5,
+      "historical_passed": 3,
+      "candidate_passed": 3,
+      "historical_pass_at_1": 0.6,
+      "candidate_pass_at_1": 0.6,
+      "gains": 1,
+      "losses": 1
+    },
+    "yelp/query2": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 1,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.2,
+      "gains": 1,
+      "losses": 0
+    },
+    "yelp/query3": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "yelp/query4": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "yelp/query5": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    },
+    "yelp/query6": {
+      "trials": 5,
+      "historical_passed": 1,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.2,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 1
+    },
+    "yelp/query7": {
+      "trials": 5,
+      "historical_passed": 0,
+      "candidate_passed": 0,
+      "historical_pass_at_1": 0.0,
+      "candidate_pass_at_1": 0.0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "usage": {
+    "historical": {
+      "model_calls": {
+        "sum": 2753,
+        "median": 12.0
+      },
+      "tool_turns": {
+        "sum": 2483,
+        "median": 11.0
+      },
+      "prompt_tokens": {
+        "sum": 6226596,
+        "median": 24175.0
+      },
+      "completion_tokens": {
+        "sum": 589091,
+        "median": 2331.0
+      }
+    },
+    "candidate": {
+      "model_calls": {
+        "sum": 2772,
+        "median": 12.0
+      },
+      "tool_turns": {
+        "sum": 2502,
+        "median": 11.0
+      },
+      "prompt_tokens": {
+        "sum": 7132867,
+        "median": 27898.0
+      },
+      "completion_tokens": {
+        "sum": 573769,
+        "median": 2247.5
+      }
+    }
+  },
+  "actions": {
+    "historical": {
+      "reference_batch": {
+        "calls": 0,
+        "completed": 0,
+        "errors": 0,
+        "missing_result": 0,
+        "data_queries": 0,
+        "catalog_queries": 0,
+        "trials_with_calls": 0,
+        "trials_with_completions": 0
+      },
+      "mongo_aggregate_alias": {
+        "calls": 61,
+        "completed": 0,
+        "errors": 61,
+        "missing_result": 0,
+        "trials_with_calls": 40,
+        "trials_with_completions": 0
+      }
+    },
+    "candidate": {
+      "reference_batch": {
+        "calls": 22,
+        "completed": 13,
+        "errors": 9,
+        "missing_result": 0,
+        "data_queries": 13,
+        "catalog_queries": 26,
+        "trials_with_calls": 20,
+        "trials_with_completions": 12
+      },
+      "mongo_aggregate_alias": {
+        "calls": 116,
+        "completed": 94,
+        "errors": 22,
+        "missing_result": 0,
+        "trials_with_calls": 37,
+        "trials_with_completions": 35
+      }
+    }
+  }
+}

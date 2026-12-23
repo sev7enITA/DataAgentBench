@@ -1,5 +1,7 @@
 # Qwen4 MongoDB and cross-database tool experiment
 
+[Completed comparison](results/tools-v1/README.md)
+
 The comparator is the published Qwen4-35B-A3B Q4_K_M **catalog** run at 27.1169108669% dataset-macro Pass@1 (83/270). Its 54 questions, 12 datasets, five repetitions, input hashes, model weights, seed schedule and decoding limits are frozen in [configuration.json](configuration.json). The earlier baseline without the catalog is a different condition. [Historical source and evidence](https://github.com/sev7enITA/DataAgentBench/tree/534311be9242605ccebabfbef0b3d358656e52e0/agents/ontograph-qwen4)
 
 ## Treatments

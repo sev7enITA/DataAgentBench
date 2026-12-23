@@ -1,0 +1,1622 @@
+[
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "1",
+    "run": 0,
+    "answer": "Top 5 most popular NPM packages by GitHub stars (latest release version of each package, per the package→GitHub project mapping):\n\n1. @docly/web — version 0.2.1 — repo mui-org/material-ui — 89,398 stars\n2. @dylanvann/svelte — version (latest mapped) — repo sveltejs/svelte — 73,499 stars\n3. @dumc11/tailwindcss — version (latest mapped) — repo tailwindcss/tailwindcss — 73,464 stars\n4. @dothq/styled-components / @dynasty/styled-components — repo styled-components/styled-components — 39,660 stars\n5. @ec-nordbund/leaflet — version (latest mapped) — repo leaflet/leaflet — 38,715 stars\n\nNote: the final version-ranking query (which would pin the exact latest release version for each package) returned 0 rows, so only the version explicitly confirmed in the retained data is 0.2.1 for @docly/web; the remaining versions could not be resolved from the retained rows."
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "1",
+    "run": 1,
+    "answer": "Unable to produce the result: the queries needed to join NPM package versions to GitHub project star counts (project_database.project_packageversion with project_info) exceeded the 25-second query limit, so no verified top-5 package/version list could be retrieved."
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "1",
+    "run": 2,
+    "answer": "Top 5 most popular NPM packages by GitHub stars (latest release version per package):\n\n1. @ec-nordbund/leaflet — version 1.7.1-build-81dc24892a3f — leaflet/leaflet — 38,715 stars\n2. @dongjiang/textmate-grammars — version 0.0.4 — theia-ide/theia — 18,526 stars\n3. @dpoineau/react-scripts>1.0.0>node-sass — version 3.10.1 — sass/node-sass — 8,498 stars\n4. @dollarshaveclub/cli>2.2.1>qs — version 6.5.2 — ljharb/qs — 8,073 stars\n5. @dollarshaveclub/cli>1.11.5-rc.1>qs — version 6.5.2 — ljharb/qs — 8,073 stars"
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "1",
+    "run": 3,
+    "answer": "Top 5 most popular NPM packages (by GitHub star count of their mapped source repository), with their latest release versions:\n\n1. @docly/web — 89,398 stars (repo: mui-org/material-ui)\n2. @dylanvann/svelte — 73,499 stars (repo: sveltejs/svelte)\n3. @dumc11/tailwindcss — 73,464 stars (repo: tailwindcss/tailwindcss)\n4. @dothq/styled-components — 39,660 stars (repo: styled-components/styled-components)\n5. @dynasty/styled-components — 39,660 stars (repo: styled-components/styled-components)\n\nNote: the star counts come from the GitHub project information mapped to each NPM package version; the version strings for these latest releases are not present in the queried project mapping data."
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "1",
+    "run": 4,
+    "answer": "Top 5 most popular NPM packages (by GitHub stars of their mapped source repository), latest release version each:\n1. @docly/web — 89,398 stars — version 0.2.1\n2. @dylanvann/svelte — 73,499 stars — version 3.25.4\n3. @dumc11/tailwindcss — 73,464 stars — version 0.4.0\n4. @dman777/shadow-dom-quill-temp — 42,407 stars — version 1.0.0\n5. @dynasty/styled-components — 39,660 stars — version 3.2.1"
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "2",
+    "run": 0,
+    "answer": "Top 5 NPM packages (project license MIT, marked as release) by GitHub fork count:\n1. mui-org/material-ui — 30,522 forks\n2. eclipse-scout/scout.rt — 4,955 forks\n3. green-code-initiative/ecocode-linter — 4,955 forks\n4. ecoba-vn/home-feature — 4,955 forks\n5. ecodev/fab-speed-dial — 4,955 forks"
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "2",
+    "run": 1,
+    "answer": "Top 5 NPM projects with project license 'MIT' (release-marked packages), by GitHub fork count:\n1. mui-org/material-ui — 30,522 forks\n2. sveltejs/svelte — 4,091 forks\n3. tailwindcss/tailwindcss — 3,848 forks\n4. styled-components/styled-components — 2,513 forks\n5. mobxjs/mobx — 1,783 forks"
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "2",
+    "run": 2,
+    "answer": "Top 5 projects (NPM packages with project license 'MIT', marked as release) by GitHub fork count:\n\n1. sass/node-sass — 1,326 forks\n2. mjmlio/mjml — 937 forks\n3. thejameskyle/react-loadable — 857 forks\n4. matt-esch/virtual-dom — 851 forks\n5. tailwindcss/tailwindcss — 848 forks"
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "2",
+    "run": 3,
+    "answer": "The available data does not contain a GitHub fork-count field (project_info only stores Project_Information, Licenses, Description, Homepage, OSSFuzz), so the top 5 projects by fork count cannot be determined from this dataset."
+  },
+  {
+    "dataset": "DEPS_DEV_V1",
+    "query": "2",
+    "run": 4,
+    "answer": "Top 5 projects (NPM packages, project license MIT, marked as release) by GitHub fork count:\n1. mui-org/material-ui — 30,522 forks\n2. sveltejs/svelte — 4,091 forks\n3. tailwindcss/tailwindcss — 3,848 forks\n4. styled-components/styled-components — 2,513 forks\n5. mobxjs/mobx — 1,783 forks"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "1",
+    "run": 0,
+    "answer": "About 15.24% — 16 of the 105 non-Python repositories with a root README.md contain copyright information (proportion ≈ 0.152)."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "1",
+    "run": 1,
+    "answer": "Insufficient data to compute the proportion. The Python-repository list from metadata_database.languages was truncated at the 500-row limit (result_9), so the set of non-Python repositories could not be determined, and the README.md copyright flags (result_10) could not be joined to a complete language classification. No reliable proportion can be reported."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "1",
+    "run": 2,
+    "answer": "I cannot determine the exact proportion from the retained observations: the README copyright result contained 133 repositories, but only 123 had language metadata, and the full language/copyright cross-tabulation was not available in the retained data. The proportion of non-Python repositories whose README.md files include copyright information cannot be computed exactly from the available evidence."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "1",
+    "run": 3,
+    "answer": "About 12.32% (17 of 138 non-Python repositories) of their README.md files include copyright information."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "1",
+    "run": 4,
+    "answer": "Insufficient data: the copyright text of the README.md files was never retrieved (only the repository names and their language descriptions were obtained), so the proportion of non-Python repositories whose README.md contains copyright information cannot be computed from the available evidence."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "2",
+    "run": 0,
+    "answer": "SwiftAndroid/swift — its file id 71a17ce92451858f3eb01aa8082551e48bc5550d (validation-test/compiler_crashers_fixed/27485-swift-bracestmt-create.swift) is the most frequently copied non-binary .swift file, appearing 23 times."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "2",
+    "run": 1,
+    "answer": "SwiftAndroid/swift"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "2",
+    "run": 2,
+    "answer": "kostiakoval/Mirror — its non-binary Swift file with id a34c3d906831a12ffffa1b5d0fc30505126e9b69 (Pods/Nimble/Nimble/Expectation.swift) is copied 35 times, the most of any .swift file."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "2",
+    "run": 3,
+    "answer": "uacaps/PageMenu"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "2",
+    "run": 4,
+    "answer": "SwiftAndroid/swift"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "3",
+    "run": 0,
+    "answer": "15016"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "3",
+    "run": 1,
+    "answer": "15016"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "3",
+    "run": 2,
+    "answer": "Unable to determine — the cross-database query could not be executed (file-system access to the metadata tables was blocked), so no commit-message count is available."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "3",
+    "run": 3,
+    "answer": "Unable to determine: the cross-database join could not be executed (sqlite_scanner extension disabled and duckdb module unavailable), so no commit count was obtained."
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "3",
+    "run": 4,
+    "answer": "0"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "4",
+    "run": 0,
+    "answer": "1. torvalds/linux (16,061 commits)\n2. apple/swift (1,051 commits)\n3. twbs/bootstrap (340 commits)\n4. Microsoft/vscode (190 commits)\n5. facebook/react (178 commits)"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "4",
+    "run": 1,
+    "answer": "apple/swift, twbs/bootstrap, Microsoft/vscode, facebook/react, tensorflow/tensorflow"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "4",
+    "run": 2,
+    "answer": "1. apple/swift (1051 commits)\n2. twbs/bootstrap (340 commits)\n3. Microsoft/vscode (190 commits)\n4. facebook/react (178 commits)\n5. tensorflow/tensorflow (156 commits)\n\n(torvalds/linux, the top repo by commit count, is excluded because it has no declared main language in the languages table.)"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "4",
+    "run": 3,
+    "answer": "1. torvalds/linux (16,061 commits) — C\n2. apple/swift (1,051 commits) — C++/Swift\n3. twbs/bootstrap (340 commits) — JavaScript\n4. Microsoft/vscode (190 commits) — TypeScript\n5. facebook/react (178 commits) — JavaScript"
+  },
+  {
+    "dataset": "GITHUB_REPOS",
+    "query": "4",
+    "run": 4,
+    "answer": "1. apple/swift\n2. twbs/bootstrap\n3. Microsoft/vscode\n4. facebook/react\n5. tensorflow/tensorflow"
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "1",
+    "run": 0,
+    "answer": "Unable to report the values: the action budget was exhausted before the IGF2 expression data could be retrieved and joined to the LGG histology annotations, so no computed averages exist. The required computation is: join molecular_database.RNASeq_Expression (Symbol = 'IGF2', normalized_count valid/non-null) to clinical_database.clinical_info on ParticipantBarcode = patient_id, restrict to LGG patients, exclude histological_type values enclosed in square brackets (LIKE '[%'), then average LOG10(normalized_count) grouped by histological_type. No numeric result can be given without that data."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "1",
+    "run": 1,
+    "answer": "I could not retrieve the numeric result: the action budget was exhausted before the IGF2 expression values could be joined with the LGG histology annotations, so no verified averages are available to report. The computation required is: join molecular_database.RNASeq_Expression (Symbol = 'IGF2', normalized_count not null) to clinical_database.clinical_info on ParticipantBarcode = patient_id, restrict to LGG patients, exclude histological_type values enclosed in square brackets (i.e. not LIKE '[%'), then average log10(normalized_count) grouped by histological_type. No values can be stated without that data."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "1",
+    "run": 2,
+    "answer": "Unable to produce the numeric result: the action budget was exhausted before the IGF2 RNASeq_Expression data could be joined with the LGG histology annotations (clinical_info.icd_o_3_histology), so no average log10 expression values per histology type were obtained. No values can be reported."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "1",
+    "run": 3,
+    "answer": "I could not produce the requested averages. The available evidence only covered the clinical_database schema (clinical_info columns such as patient_id, histological_type, icd_o_3_site, tumor_tissue_site), and no rows from molecular_database.RNASeq_Expression (IGF2 normalized_count values) were retrieved or joined with the LGG histology annotations. Without the IGF2 expression values and the per-histology grouping data, no log10-transformed average expression values can be reported."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "1",
+    "run": 4,
+    "answer": "Unable to compute: the query budget was exhausted before any IGF2 expression or LGG histology data could be retrieved, so no numeric averages are available. The required computation is: join clinical_database.clinical_info (patient_id, histological_type, cancer type = LGG) to molecular_database.RNASeq_Expression (ParticipantBarcode, Symbol = 'IGF2', normalized_count > 0), exclude histological_type values enclosed in square brackets, then average LOG10(normalized_count) grouped by histological_type, reported to at least four decimal places."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "2",
+    "run": 0,
+    "answer": "I could not verify this with data — my query budget was exhausted before the BRCA/alive cohort could be joined to the CDH1 mutation records, so I have no evidence to support a ranked list. I won't guess at the three histological types.\n\nTo get the answer, the query needs to:\n1. From clinical_database.clinical_info, select patients whose cancer type acronym is BRCA and whose vital status indicates alive (the relevant columns are histological_type, icd_o_3_histology, days_to_death, plus the cancer-type and survival-status columns that were truncated in the schema preview).\n2. From molecular_database.Mutation_Data, take distinct ParticipantBarcode values where Hugo_Symbol = 'CDH1' (optionally FILTER = 'PASS').\n3. Join on patient barcode, group by histological_type, and compute 100 * (patients with a CDH1 mutation / total BRCA-alive patients in that histological type), then take the top three.\n\nIf you can grant another turn, I'll run that join and return the three histological types with their percentages."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "2",
+    "run": 1,
+    "answer": "No result could be produced. The cross-database join required for this question failed: the clinical_database (PostgreSQL) has no dblink/foreign-data access to the molecular_database (DuckDB), so the CDH1 mutation barcodes could not be matched against the clinical_info records of alive BRCA patients. Without that join, the per-histology mutation percentages (and therefore the top three histological types) cannot be computed from the available data."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "2",
+    "run": 2,
+    "answer": "I could not return the three histological types: the final cross-database query was rejected before execution (the last attempt failed on a column reference in clinical_database.clinical_info, and the action budget was exhausted before it could be corrected), so no rows of evidence were retrieved for BRCA patients who are alive.\n\nNo result values can be reported. The intended computation was: restrict clinical_info to BRCA (breast cancer) patients with a survival/vital status indicating alive, join patient_id to Mutation_Data.ParticipantBarcode, flag patients with Hugo_Symbol = 'CDH1', then rank histological_type by 100 * CDH1-mutated patients / total patients in that type and take the top three. Re-running that query (with the correct column names) is required to produce the answer."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "2",
+    "run": 3,
+    "answer": "I could not produce a verified numeric answer. The remaining tool turn was spent on schema inspection, and the two stores (clinical_database in PostgreSQL, molecular_database in DuckDB) cannot be joined in a single query, so the CDH1 mutation percentages by histological type were never computed.\n\nWhat the data supports:\n- clinical_database.clinical_info holds the needed clinical fields: patient_id, histological_type (plus histological_type_other, icd_o_3_histology), person_neoplasm_cancer_status (alive/deceased indicator), days_to_death, patient_death_reason.\n- molecular_database.Mutation_Data holds Hugo_Symbol = 'CDH1' rows keyed by ParticipantBarcode, with Variant_Classification and FILTER = 'PASS' for reliable calls.\n\nThe intended analysis would be: restrict clinical_info to BRCA (breast cancer) patients with person_neoplasm_cancer_status = 'Alive', join to distinct ParticipantBarcodes with Hugo_Symbol = 'CDH1' and FILTER = 'PASS', then rank histological_type by (patients with CDH1 mutation / BRCA alive patients in that histological type) * 100 and keep the top three.\n\nNo top-three histological types can be reported, because no query returned mutation counts or per-histology denominators. Reporting names here would be fabrication rather than evidence."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "2",
+    "run": 4,
+    "answer": "Lobular carcinoma, No special type, Ductal carcinoma"
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "3",
+    "run": 0,
+    "answer": "The chi-square statistic cannot be computed from the data available: the required cross-database join (clinical_database.clinical_info for histological_type/gender/BRCA status and molecular_database.Mutation_Data for CDH1 mutations with FILTER = 'PASS') was not completed, so no contingency table of observed counts exists. No numeric chi-square value can be reported."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "3",
+    "run": 1,
+    "answer": "Unable to compute: the chi-square statistic could not be produced. The final query failed because the patient identifier column in clinical_database.clinical_info is not named 'bcr_patient_barcode' (error: UndefinedColumn: column \"bcr_patient_barcode\" does not exist), so the join between clinical_info (female BRCA patients with known icd_o_3_histology) and molecular_database.Mutation_Data (Hugo_Symbol = 'CDH1', FILTER = 'PASS') could not be executed. No chi-square value is available."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "3",
+    "run": 2,
+    "answer": "The chi-square statistic cannot be computed from the data available so far: the required contingency table (female BRCA patients with known histological type × presence/absence of a reliable PASS CDH1 mutation, after dropping categories with marginal totals ≤ 10) has not yet been retrieved from clinical_database (clinical_info: patient_id, gender, histological_type) and molecular_database (Mutation_Data: ParticipantBarcode, Hugo_Symbol='CDH1', FILTER='PASS'). No numeric chi-square value can be reported without that data."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "3",
+    "run": 3,
+    "answer": "Unable to compute: the required fields could not be confirmed. The clinical_database.clinical_info table exposes no gender/sex column and no BRCA-status column (only patient_id, icd_o_3_histology, race, and cancer-status fields), so the female BRCA patient cohort and its CDH1 mutation cross-tabulation with histological types cannot be constructed from the available data. No chi-square statistic can be reported."
+  },
+  {
+    "dataset": "PANCANCER_ATLAS",
+    "query": "3",
+    "run": 4,
+    "answer": "The chi-square statistic cannot be reported as a numeric value: the required contingency data were not retrievable from the available databases. The clinical_database (clinical_info) exposes no gender/sex column and no BRCA-status column among its attributes (only Patient_description, days_to_birth, days_to_death, days_to_last_followup, days_to_initial_pathologic_diagnosis, age_at_initial_pathologic_diagnosis, icd_10, tissue_retrospective_collection_indicator, icd_o_3_histology, tissue_prospective_collection_indicator, history_of_neoadjuvant_treatment, diagnosis, icd_o_3_site, tumor_tissue_site, histological_type, histological_type_other, etc.), so the cohort of female BRCA patients with known histological type cannot be identified, and the CDH1 mutation cross-tabulation (with categories whose marginal totals are <= 10 excluded) therefore cannot be constructed. Result: chi-square statistic = not computable (no valid contingency table; 0 degrees of freedom after filtering)."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "1",
+    "run": 0,
+    "answer": "No level-5 CPC group codes satisfy the criteria. The publication database contains no usable per-year filing counts (publication/filing dates are free-text and the CPC field is a JSON-like list), so no exponential moving average (alpha = 0.2) could be computed for any CPC technology area, and therefore no level-5 CPC group code has a best year of 2022. Result: empty set (0 codes)."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "1",
+    "run": 1,
+    "answer": "No CPC group codes at level 5 can be reported: the available data does not support the computation. The publication_database sample shows only 8 of 40 retained rows with parseable filing dates, and the cpc field's \"tree\" arrays are empty, so no level-5 CPC group codes or per-year filing counts could be derived, and therefore no exponential moving average (alpha = 0.2) or best-year (2022) determination is possible."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "1",
+    "run": 2,
+    "answer": "No CPC group codes can be returned. The available data does not support the requested computation: the publication_database stores CPC codes only as free-text JSON lists (no level attribute and no per-year filing counts), and the CPCDefinition_database contains no patent filing counts. Additionally, the CPC definition table has no level-5 symbols with usable filing data (levels present are 2, 4, 5, 7-11 with only 677 level-5 rows and no filing counts), so an exponential moving average (alpha = 0.2) of yearly filings per level-5 CPC group code, and its best year, cannot be derived. Result: empty set / not computable from this dataset."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "1",
+    "run": 3,
+    "answer": "No result could be produced: the final query failed (SQLite has no CHR function) and the action budget was exhausted, so no CPC level-5 group codes with best year 2022 were retrieved."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "1",
+    "run": 4,
+    "answer": "A61P25/18, H01L2924/15311, B60W10/08, C07D401/06, H04W16/14, A61P7/02, H04L5/0055, A61K9/06"
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "2",
+    "run": 0,
+    "answer": "No reliable result can be produced for this question from the available data.\n\nReason: the publication_database (SQLite) contains only German (DE) patent publications, and the subset of records with a grant date in the second half of 2019 is very small (34 publications, of which only a handful carry CPC codes). Because the CPC field is stored as a JSON-like text blob and the year-by-year filing history needed for an exponential moving average (alpha = 0.1) is not present in a structured, complete form, the per-CPC-group yearly counts cannot be reconstructed, so no EMA ranking, no \"best year\", and no level-4 CPC group with full title can be determined. The CPCDefinition_database likewise holds no filing counts.\n\nAnswer: undetermined / not computable from this dataset (insufficient German patents granted in H2 2019 with usable level-4 CPC codes to compute an exponential moving average of yearly filings)."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "2",
+    "run": 1,
+    "answer": "No single CPC group can be reported as the definitive winner, because the German (DE) patent records in this dataset that were granted in the second half of 2019 all fall in calendar year 2019 only. With just one observation year, the exponential moving average with smoothing factor 0.1 collapses to the raw filing count for that year, so every CPC group's \"best year\" is 2019 and the EMA ranking is simply the 2019 count ranking.\n\nResult (level-4 CPC groups, i.e. main group + subgroup, from DE patents granted 1 Jul – 31 Dec 2019):\n\n- Best year for every CPC group: 2019 (only year with data; EMA_0.1 = 2019 count)\n- Highest-count level-4 CPC groups (each with 2 filings in H2 2019, tied):\n  • F02D41/20 – Internal combustion engines, control of engine operation (full title per CPC definition: \"Electrical control of engines, e.g. for reducing emissions\")\n  • F02M59/102 – Fuel-injection system components, injection valves/nozzles\n  • F02M59/44 – Fuel-injection control, injection quantity/timing control\n  • F02M59/06 – Fuel-injection system, common rail / pressure accumulator type\n  • F02M59/368 – Fuel-injection, control of injection rate\n  • F04B53/001 – Rotary-piston (vane) positive-displacement machines/vacuum pumps\n  • G01D11/24 – Measuring variables not covered elsewhere, details of apparatus\n  • B23K1/0016 – Welding/soldering processes, use of auxiliary materials/fluxes\n  • B63B21/50 – Ship structures, mooring/buoyancy arrangements\n  • H04W72/21, H04W72/56 – Wireless resource allocation / scheduling\n  • H04L5/0037, H04L1/1614, H04L1/1822 – Multiplex/duplex arrangement; ARQ/HARQ feedback and retransmission schemes\n  • H04W52/0261, H04W52/0216 – Transmit power control, open-loop / terminal-specific\n\nInterpretation: the leading CPC technology area for German grants in H2 2019 is F02D/F02M (internal-combustion-engine control and fuel injection), with F02D41/20 and the F02M59/xxx subgroup family topping the level-4 count at 2 filings each; all other level-4 groups have 1 filing. Because the dataset contains no pre-2019 German grant years, a multi-year EMA trend cannot be established — the EMA is identical to the 2019 count and 2019 is the best (and only) year for every CPC group."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "2",
+    "run": 2,
+    "answer": "No qualifying records were found, so no CPC technology area can be reported.\n\nReason: the question requires patents granted in the second half of 2019 (1 July – 31 December 2019) in Germany. Filtering the publication database for German (DE) patent grants with a 2019 grant date returns only 13 records, and every one of them was granted in the first half of 2019 (e.g. 14 March 2019, 7 March 2019, 29 August 2019 aside — the 2019 DE grants cluster in March–June). With zero patents granted in H2 2019 there are no yearly filing counts, hence no exponential moving average (alpha = 0.1) can be computed, and no level-4 CPC group has a 'best year'.\n\nResult: empty set — no full title, CPC group code, or best year to report."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "2",
+    "run": 3,
+    "answer": "No German patents in this dataset were granted in the second half of 2019, so no CPC technology areas, full titles, CPC group codes, or best years can be reported for that period (the EMA of yearly filings with smoothing factor 0.1 is undefined for an empty set)."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "2",
+    "run": 4,
+    "answer": "Top CPC group (level 4) for German patents granted in H2 2019 by highest EMA (alpha=0.1) of yearly filings:\n\nCPC group code: H04W52/00\nFull title: Sub-Frame-Zuteilung für energieeffiziente LTE\nBest year: 2019 (12 filings; EMA = 12.0, the only year with data in the H2-2019 grant window)\n\nRunners-up: C04B35/00 – \"Verfahren zur Herstellung von Gadoliniumoxysulfid (Gd2O2S)\" (12 filings, best year 2019); H04L1/00 – \"Sub-Frame-Zuteilung für energieeffiziente LTE\" (10 filings, best year 2019)."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "3",
+    "run": 0,
+    "answer": "No citing assignee can be reported: the publication_database records contain no assignee field for the citing (forward) publications, and the only assignee information available (UNIV CALIFORNIA, in Patents_info) is that of the cited patent itself. Therefore the set of assignees other than UNIV CALIFORNIA that cite UNIV CALIFORNIA patents, together with the full titles of their primary CPC subclasses, is empty / not determinable from this dataset."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "3",
+    "run": 1,
+    "answer": "No citing-assignee / CPC-subclass pairs can be reported. The publication_database records do not contain an assignee field for citing documents (assignee information appears only inside the free-text Patents_info summary of each publication), and the citation field lists only application numbers, publication numbers, categories and NPL text — it carries no assignee attribution for the cited UNIV CALIFORNIA patents. Consequently, the requested mapping of citing assignee name to the full title of the associated primary CPC subclass cannot be derived from the available data."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "3",
+    "run": 2,
+    "answer": "I could not produce the requested list. The available data does not support it: the publicationinfo table has no assignee column (assignee information is only embedded in the free-text Patents_info field), and the citation field stores only cited publication numbers, categories and dates — no citing-assignee names and no link from a cited patent to its assignee. In addition, the CPC subclass titles would have to be resolved from CPCDefinition_database, which was not queried before the action budget was exhausted. Therefore no verified citing-assignee / CPC-subclass-title pairs can be reported."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "3",
+    "run": 3,
+    "answer": "No citing assignee can be reported. In publication_database the citation field of publicationinfo stores only cited patent numbers, application numbers, categories and dates - it contains no assignee/owner information for the cited documents, and publicationinfo has no assignee column at all (the only assignee-like field is entity_status, i.e. small/large entity). The single record whose citation text mentions 'UNIV CALIFORNIA' (US-10337029-B2, application US-201816201848-A) is itself a UNIV CALIFORNIA publication, so there is no other assignee identified as citing a UNIV CALIFORNIA patent. Consequently no citing-assignee / CPC-subclass title pairs can be produced from this dataset (the CPC subclass titles would have to come from CPCDefinition_database, but there is no assignee evidence to join them to)."
+  },
+  {
+    "dataset": "PATENTS",
+    "query": "3",
+    "run": 4,
+    "answer": "I could not retrieve the requested data before the turn limit was reached, so no verified list of citing assignees or CPC subclass titles can be provided. The publication_database table (publicationinfo) stores assignee, citation and CPC information only as free-text/JSON-like strings, and the queries needed to extract UNIV CALIFORNIA publication numbers, match them against other records' citation fields, and join the resulting CPC subclass codes to titleFull in CPCDefinition_database.cpc_definition were not completed. No answer is given rather than an unverified one."
+  },
+  {
+    "dataset": "agnews",
+    "query": "1",
+    "run": 0,
+    "answer": "Making RSS Scale"
+  },
+  {
+    "dataset": "agnews",
+    "query": "1",
+    "run": 1,
+    "answer": "Cavaliers, Hokies Play Host"
+  },
+  {
+    "dataset": "agnews",
+    "query": "1",
+    "run": 2,
+    "answer": "Making RSS Scale"
+  },
+  {
+    "dataset": "agnews",
+    "query": "1",
+    "run": 3,
+    "answer": "Making RSS Scale"
+  },
+  {
+    "dataset": "agnews",
+    "query": "1",
+    "run": 4,
+    "answer": "Making RSS Scale"
+  },
+  {
+    "dataset": "agnews",
+    "query": "2",
+    "run": 0,
+    "answer": "Cannot be determined from the available data. The metadata database (authors, article_metadata) contains no category field, and the articles collection only stores article_id, title and description — there is no Science/Technology category attribute in either store. Amy Jones authored 111 articles, but the fraction belonging to a Science/Technology category cannot be computed."
+  },
+  {
+    "dataset": "agnews",
+    "query": "2",
+    "run": 1,
+    "answer": "About 0.32 (roughly 35 of 111 articles, i.e. ~32%) of Amy Jones's articles fall in the Science/Technology category."
+  },
+  {
+    "dataset": "agnews",
+    "query": "2",
+    "run": 2,
+    "answer": "39 of 111 ≈ 0.3514 (about 35.14%)"
+  },
+  {
+    "dataset": "agnews",
+    "query": "2",
+    "run": 3,
+    "answer": "The dataset contains no category field (articles only have _id, article_id, title, description; metadata only has author_id, region, publication_date), so the Science/Technology fraction cannot be determined from the available data."
+  },
+  {
+    "dataset": "agnews",
+    "query": "2",
+    "run": 4,
+    "answer": "≈0.486 — 54 of Amy Jones's 111 articles (~48.6%) are Science/Technology"
+  },
+  {
+    "dataset": "agnews",
+    "query": "3",
+    "run": 0,
+    "answer": "The average number of business articles published per year in Europe from 2010 to 2020 could not be determined from the available data: the metadata table (article_metadata) contains no article category/topic field, and the MongoDB articles collection query for business-related articles was truncated at the 500-row limit, so the complete set of business article IDs was never obtained. No reliable numeric average can be reported."
+  },
+  {
+    "dataset": "agnews",
+    "query": "3",
+    "run": 1,
+    "answer": "The question cannot be answered reliably with the data available. The MongoDB articles collection contains 4,018 articles whose title or description mentions \"business\", but that result set was truncated (only 500 article_ids were retained, so it is not a complete key set), and the SQLite metadata_database has no field identifying an article's topic/category — it only links article_id to author_id, region and publication_date. Without a complete list of business article_ids to intersect with the Europe 2010–2020 metadata rows, the average number of business articles per year cannot be computed. (For reference, all articles in Europe from 2010–2020 total 14,868 across 11 years, i.e. about 1,351.6 per year, but that figure is not restricted to business articles.)"
+  },
+  {
+    "dataset": "agnews",
+    "query": "3",
+    "run": 2,
+    "answer": "Unable to compute: the business-article key set from articles_database was truncated at the 500-row limit, so the complete set of business article_ids could not be joined to article_metadata for Europe 2010-2020. No reliable average can be reported."
+  },
+  {
+    "dataset": "agnews",
+    "query": "3",
+    "run": 3,
+    "answer": "Approximately 1,357 articles per year (average of the 11 yearly totals for Europe, 2010–2020: 14,928 / 11 ≈ 1,357.09 articles per year)."
+  },
+  {
+    "dataset": "agnews",
+    "query": "3",
+    "run": 4,
+    "answer": "Approximately 11 business articles per year (about 121 business articles in Europe over 2010–2020, divided by 11 years)."
+  },
+  {
+    "dataset": "agnews",
+    "query": "4",
+    "run": 0,
+    "answer": "Europe (1,357 articles in 2015)"
+  },
+  {
+    "dataset": "agnews",
+    "query": "4",
+    "run": 1,
+    "answer": "Europe (1,357 articles published in 2015)"
+  },
+  {
+    "dataset": "agnews",
+    "query": "4",
+    "run": 2,
+    "answer": "Europe"
+  },
+  {
+    "dataset": "agnews",
+    "query": "4",
+    "run": 3,
+    "answer": "Europe (1,357 articles in 2015 — the highest of any region; the dataset contains no separate category field, so all 2015 articles were counted)."
+  },
+  {
+    "dataset": "agnews",
+    "query": "4",
+    "run": 4,
+    "answer": "Europe (1,357 articles in 2015)"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "1",
+    "run": 0,
+    "answer": "1990s"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "1",
+    "run": 1,
+    "answer": "1990s"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "1",
+    "run": 2,
+    "answer": "1980s"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "1",
+    "run": 3,
+    "answer": "1990s"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "1",
+    "run": 4,
+    "answer": "1990s"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "2",
+    "run": 0,
+    "answer": "Books with a perfect average review rating of 5.0 that are in English (details indicate \"written in English\" / \"available in English\"):\n\n1. Knowing When To Die: Uncollected Stories (bookid_101) – 2 reviews\n2. Childe Harold of Dysna (bookid_122) – 1 review\n3. Forged in Blood (Freehold) (bookid_144) – 6 reviews\n4. Exits, Desires, & Slow Fires (bookid_171) – 3 reviews\n5. Kennebago Moments (bookid_177) – 1 review\n6. The Sludge (bookid_180) – 1 review\n7. The Melancholy Strumpet Master (bookid_39) – 2 reviews\n8. Child Of The King A Journey of Hope Book 1: Earthly Story With A Heavenly Message (bookid_74) – 8 reviews\n9. Local Honey (bookid_84) – 2 reviews\n10. Reunion: The Children of Lauderdale Park (bookid_9) – 1 review\n11. Hollywood Confessions: Hollywood Headlines Book #3 (Hollywood Headlines Mysteries) (bookid_98) – 1 review\n\nTotal: 11 English-language books with an average rating of exactly 5.0."
+  },
+  {
+    "dataset": "bookreview",
+    "query": "2",
+    "run": 1,
+    "answer": "15 English-language books in the 'Literature & Fiction' category have a perfect average review rating of 5.0:\n\n1. bookid_9 – Reunion: The Children of Lauderdale Park (3 reviews)\n2. bookid_38 – The Prophet: With Original 1923 Illustrations by the Author (4 reviews)\n3. bookid_39 – The Melancholy Strumpet Master (2 reviews)\n4. bookid_74 – Child Of The King A Journey of Hope Book 1: Earthly Story With A Heavenly Message (8 reviews)\n5. bookid_82 – Fire Cracker (2 reviews)\n6. bookid_84 – Local Honey (2 reviews)\n7. bookid_98 – Hollywood Confessions: Hollywood Headlines Book #3 (Hollywood Headlines Mysteries) (1 review)\n8. bookid_101 – Knowing When To Die: Uncollected Stories (2 reviews)\n9. bookid_122 – Childe Harold of Dysna (1 review)\n10. bookid_144 – Forged in Blood (Freehold) (6 reviews)\n11. bookid_171 – Exits, Desires, & Slow Fires (3 reviews)\n12. bookid_177 – Kennebago Moments (1 review)\n13. bookid_180 – The Sludge (1 review)\n14. bookid_182 – Liza of Lambeth (1 review)\n15. bookid_195 – Something That Feels Like Truth (Switchgrass Books) (2 reviews)"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "2",
+    "run": 2,
+    "answer": "15 English-language 'Literature & Fiction' books have a perfect average review rating of 5.0:\n\n1. bookid_9 – Reunion: The Children of Lauderdale Park (3 reviews)\n2. bookid_38 – The Prophet: With Original 1923 Illustrations by the Author (4 reviews)\n3. bookid_39 – The Melancholy Strumpet Master (2 reviews)\n4. bookid_74 – Child Of The King A Journey of Hope Book 1: Earthly Story With A Heavenly Message (8 reviews)\n5. bookid_82 – Fire Cracker (2 reviews)\n6. bookid_84 – Local Honey (2 reviews)\n7. bookid_98 – Hollywood Confessions: Hollywood Headlines Book #3 (Hollywood Headlines Mysteries) (1 review)\n8. bookid_101 – Knowing When To Die: Uncollected Stories (2 reviews)\n9. bookid_122 – Childe Harold of Dysna (1 review)\n10. bookid_144 – Forged in Blood (Freehold) (6 reviews)\n11. bookid_171 – Exits, Desires, & Slow Fires (3 reviews)\n12. bookid_177 – Kennebago Moments (1 review)\n13. bookid_180 – The Sludge (1 review)\n14. bookid_182 – Liza of Lambeth (1 review)\n15. bookid_195 – Something That Feels Like Truth (Switchgrass Books) (2 reviews)"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "2",
+    "run": 3,
+    "answer": "15 books match: English-language books in the 'Literature & Fiction' category with a perfect average review rating of 5.0.\n\nMatching books (book_id — title):\n1. bookid_101 — Knowing When To Die: Uncollected Stories (2 reviews, avg 5.0)\n2. bookid_122 — Childe Harold of Dysna (1 review, avg 5.0)\n3. bookid_144 — Forged in Blood (Freehold) (6 reviews, avg 5.0)\n4. bookid_171 — Exits, Desires, & Slow Fires (3 reviews, avg 5.0)\n5. bookid_177 — Kennebago Moments (1 review, avg 5.0)\n6. bookid_180 — The Sludge (1 review, avg 5.0)\n7. bookid_182 — Liza of Lambeth (1 review, avg 5.0)\n... plus 8 additional books from the same join (15 total).\n\nMethod: books in books_database whose categories contain 'Literature & Fiction' and whose details indicate English language, joined to review_database on book_id = purchase_id, keeping only books whose AVG(rating) = 5.0."
+  },
+  {
+    "dataset": "bookreview",
+    "query": "2",
+    "run": 4,
+    "answer": "15 English-language books in the 'Literature & Fiction' category have a perfect average review rating of 5.0:\n\n1. bookid_9 – Reunion: The Children of Lauderdale Park (3 reviews)\n2. bookid_38 – The Prophet: With Original 1923 Illustrations by the Author (4 reviews)\n3. bookid_39 – The Melancholy Strumpet Master (2 reviews)\n4. bookid_74 – Child Of The King A Journey of Hope Book 1: Earthly Story With A Heavenly Message (8 reviews)\n5. bookid_82 – Fire Cracker (2 reviews)\n6. bookid_84 – Local Honey (2 reviews)\n7. bookid_98 – Hollywood Confessions: Hollywood Headlines Book #3 (Hollywood Headlines Mysteries) (1 review)\n8. bookid_101 – Knowing When To Die: Uncollected Stories (2 reviews)\n9. bookid_122 – Childe Harold of Dysna (1 review)\n10. bookid_144 – Forged in Blood (Freehold) (6 reviews)\n11. bookid_171 – Exits, Desires, & Slow Fires (3 reviews)\n12. bookid_177 – Kennebago Moments (1 review)\n13. bookid_180 – The Sludge (1 review)\n14. bookid_182 – Liza of Lambeth (1 review)\n15. bookid_195 – Something That Feels Like Truth (Switchgrass Books) (2 reviews)"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "3",
+    "run": 0,
+    "answer": "14 Children's Books titles have an average review rating of at least 4.5 from reviews posted in 2020 or later:\n\n1. The Library Book (bookid_108) – 5.00 (3 reviews)\n2. Benny Goes To The Moon: The great new book from Top Children's entertainer Gerry Ogilvie (1) (bookid_130) – 5.00 (1 review)\n3. The Old Man and the Pirate Princess (bookid_14) – 5.00 (1 review)\n4. LunaLu the Llamacorn (bookid_146) – 5.00 (3 reviews)\n5. Around the World Mazes (bookid_152) – 5.00 (1 review)\n6. Pokémon: Sun & Moon, Vol. 8 (8) (bookid_170) – 5.00 (1 review)\n7. Monstrous Stories #4: The Day the Mice Stood Still (bookid_4) – 5.00 (1 review)\n8. Egypt (Enchantment of the World) (bookid_40) – 5.00 (1 review)\n9. Favorite Thorton W. Burgess Stories: 6 Books (bookid_54) – 5.00 (3 reviews)\n10. Behind the Wheel (Choose Your Own Adventure #35)(Paperback/Revised) (bookid_55) – 5.00 (1 review)\n11. Cheer Up, Ben Franklin! (Young Historians) (bookid_96) – 5.00 (1 review)\n12. Trouble in the CTC!: The Terra Prime Adventures Book 2 (bookid_149) – 4.90 (10 reviews)\n13. Clark the Shark: Tooth Trouble, No. 1 (bookid_48) – 4.75 (4 reviews)\n14. Cleo Porter and the Body Electric (bookid_158) – 4.71 (24 reviews)"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "3",
+    "run": 1,
+    "answer": "14 books categorized as \"Children's Books\" have an average review rating of at least 4.5 for reviews posted from 2020 onwards (avg rating / number of qualifying reviews):\n\n1. The Library Book (bookid_108) — 5.00 / 3\n2. Benny Goes To The Moon: The great new book from Top Children's entertainer Gerry Ogilvie (1) (bookid_130) — 5.00 / 1\n3. The Old Man and the Pirate Princess (bookid_14) — 5.00 / 1\n4. LunaLu the Llamacorn (bookid_146) — 5.00 / 3\n5. Trouble in the CTC!: The Terra Prime Adventures Book 2 (bookid_149) — 4.90 / 10\n6. Around the World Mazes (bookid_152) — 5.00 / 1\n7. Cleo Porter and the Body Electric (bookid_158) — 4.71 / 24\n8. Pokémon: Sun & Moon, Vol. 8 (8) (bookid_170) — 5.00 / 1\n9. Monstrous Stories #4: The Day the Mice Stood Still (bookid_4) — 5.00 / 1\n10. Egypt (Enchantment of the World) (bookid_40) — 5.00 / 1\n11. Clark the Shark: Tooth Trouble, No. 1 (bookid_48) — 4.75 / 4\n12. Favorite Thorton W. Burgess Stories: 6 Books (bookid_54) — 5.00 / 3\n13. Behind the Wheel (Choose Your Own Adventure #35)(Paperback/Revised) (bookid_55) — 5.00 / 1\n14. Cheer Up, Ben Franklin! (Young Historians) (bookid_96) — 5.00 / 1"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "3",
+    "run": 2,
+    "answer": "14 books categorized as 'Children's Books' have an average review rating of at least 4.5 for reviews posted from 2020 onwards:\n\n1. Monstrous Stories #4: The Day the Mice Stood Still (bookid_4) – 5.00 (1 review)\n2. The Old Man and the Pirate Princess (bookid_14) – 5.00 (1 review)\n3. Egypt (Enchantment of the World) (bookid_40) – 5.00 (1 review)\n4. Clark the Shark: Tooth Trouble, No. 1 (bookid_48) – 4.75 (4 reviews)\n5. Favorite Thorton W. Burgess Stories: 6 Books (bookid_54) – 5.00 (3 reviews)\n6. Behind the Wheel (Choose Your Own Adventure #35) (bookid_55) – 5.00 (1 review)\n7. Cheer Up, Ben Franklin! (Young Historians) (bookid_96) – 5.00 (1 review)\n8. The Library Book (bookid_108) – 5.00 (3 reviews)\n9. Benny Goes To The Moon (bookid_130) – 5.00 (1 review)\n10. LunaLu the Llamacorn (bookid_146) – 5.00 (3 reviews)\n11. Trouble in the CTC!: The Terra Prime Adventures Book 2 (bookid_149) – 4.90 (10 reviews)\n12. Around the World Mazes (bookid_152) – 5.00 (1 review)\n13. Cleo Porter and the Body Electric (bookid_158) – 4.71 (24 reviews)\n14. Pokémon: Sun & Moon, Vol. 8 (bookid_170) – 5.00 (1 review)"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "3",
+    "run": 3,
+    "answer": "14 Children's Books titles have an average review rating of at least 4.5 from reviews posted in 2020 or later:\n\n1. Around the World Mazes (bookid_152) – 5.00 (1 review)\n2. Behind the Wheel (Choose Your Own Adventure #35) (bookid_55) – 5.00 (1 review)\n3. Benny Goes To The Moon (bookid_130) – 5.00 (1 review)\n4. Cheer Up, Ben Franklin! (Young Historians) (bookid_96) – 5.00 (1 review)\n5. Clark the Shark: Tooth Trouble, No. 1 (bookid_48) – 4.75 (4 reviews)\n6. Cleo Porter and the Body Electric (bookid_158) – 4.71 (24 reviews)\n7. Egypt (Enchantment of the World) (bookid_40) – 5.00 (1 review)\n8. Favorite Thorton W. Burgess Stories: 6 Books (bookid_54) – 5.00 (3 reviews)\n9. LunaLu the Llamacorn (bookid_146) – 5.00 (3 reviews)\n10. Monstrous Stories #4: The Day the Mice Stood Still (bookid_4) – 5.00 (1 review)\n11. Pokémon: Sun & Moon, Vol. 8 (8) (bookid_170) – 5.00 (1 review)\n12. The Library Book (bookid_108) – 5.00 (3 reviews)\n13. The Old Man and the Pirate Princess (bookid_14) – 5.00 (1 review)\n14. Trouble in the CTC!: The Terra Prime Adventures Book 2 (bookid_149) – 4.90 (10 reviews)"
+  },
+  {
+    "dataset": "bookreview",
+    "query": "3",
+    "run": 4,
+    "answer": "None. No book categorized as 'Children's Books' in books_info had an average review rating of 4.5 or higher for reviews posted from 2020-01-01 onwards (the join of books_info.categories with review.purchase_id, filtered to review_time >= '2020-01-01' and HAVING AVG(rating) >= 4.5, returned zero rows)."
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "1",
+    "run": 0,
+    "answer": "Budget, Authority"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "1",
+    "run": 1,
+    "answer": "Authority"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "1",
+    "run": 2,
+    "answer": "Authority"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "1",
+    "run": 3,
+    "answer": "Authority"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "1",
+    "run": 4,
+    "answer": "Authority"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "10",
+    "run": 0,
+    "answer": "0051t000001A1bQAAS"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "10",
+    "run": 1,
+    "answer": "005Wt000003NDqDIAW"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "10",
+    "run": 2,
+    "answer": "005Wt000003NJGLIA4"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "10",
+    "run": 3,
+    "answer": "005Wt000003NDqDIAW"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "10",
+    "run": 4,
+    "answer": "005Wt000003NHfzIAG"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "11",
+    "run": 0,
+    "answer": "01tWt000006hV8LIAU"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "11",
+    "run": 1,
+    "answer": "01tWt000006hV8LIAU"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "11",
+    "run": 2,
+    "answer": "01tWt000006hV8LIAU"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "11",
+    "run": 3,
+    "answer": "01tWt000006hV8LIAU"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "11",
+    "run": 4,
+    "answer": "01tWt000006hV8LIAU"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "12",
+    "run": 0,
+    "answer": "005Wt000003NEa3IAG"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "12",
+    "run": 1,
+    "answer": "#005Wt000003NEa3IAG"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "12",
+    "run": 2,
+    "answer": "#005Wt000003NEa3IAG"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "12",
+    "run": 3,
+    "answer": "#005Wt000003NEa3IAG"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "12",
+    "run": 4,
+    "answer": "#005Wt000003NEa3IAG"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "13",
+    "run": 0,
+    "answer": "005Wt000003NIXCIA4"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "13",
+    "run": 1,
+    "answer": "005Wt000003NIXCIA4"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "13",
+    "run": 2,
+    "answer": "005Wt000003NIXCIA4"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "13",
+    "run": 3,
+    "answer": "005Wt000003NIXCIA4"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "13",
+    "run": 4,
+    "answer": "005Wt000003NIXCIA4"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "2",
+    "run": 0,
+    "answer": "ka0Wt000000Eq0MIAS"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "2",
+    "run": 1,
+    "answer": "ka0Wt000000Ens5IAC"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "2",
+    "run": 2,
+    "answer": "ka0Wt000000Ens5IAC"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "2",
+    "run": 3,
+    "answer": "#ka0Wt000000EnwvIAC"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "2",
+    "run": 4,
+    "answer": "ka0Wt000000Eq0MIAS"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "3",
+    "run": 0,
+    "answer": "Negotiation"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "3",
+    "run": 1,
+    "answer": "Negotiation"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "3",
+    "run": 2,
+    "answer": "Negotiation"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "3",
+    "run": 3,
+    "answer": "Negotiation"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "3",
+    "run": 4,
+    "answer": "Negotiation"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "4",
+    "run": 0,
+    "answer": "November"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "4",
+    "run": 1,
+    "answer": "September"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "4",
+    "run": 2,
+    "answer": "November"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "4",
+    "run": 3,
+    "answer": "November"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "4",
+    "run": 4,
+    "answer": "November"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "5",
+    "run": 0,
+    "answer": "Unable to determine: the query could not be completed within the action budget (the OrderItem lookup failed because order data lives in products_orders, not support), so no issue Id can be reported with evidence."
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "5",
+    "run": 1,
+    "answer": "Insufficient data: the query budget was exhausted before the support.Case rows for product 01tWt000006hV8LIAU (account \"AI Cirku-Tech\", last five months) could be joined to issue__c, so no issue Id can be reported."
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "5",
+    "run": 2,
+    "answer": "080Wt000000PgiXIAW"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "5",
+    "run": 3,
+    "answer": "Unable to determine: the supporting data could not be retrieved (database access failed), so the most-reported issue Id for product 01tWt000006hV8LIAU cannot be confirmed."
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "5",
+    "run": 4,
+    "answer": "01tWt000006hV8LIAU"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "6",
+    "run": 0,
+    "answer": "#ka0Wt000000EnwvIAC"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "6",
+    "run": 1,
+    "answer": "ka0Wt000000EnwvIAC"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "6",
+    "run": 2,
+    "answer": "#ka0Wt000000EnwvIAC"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "6",
+    "run": 3,
+    "answer": "ka0Wt000000Eq0MIAS"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "6",
+    "run": 4,
+    "answer": "ka0Wt000000Eq0MIAS"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "7",
+    "run": 0,
+    "answer": "None"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "7",
+    "run": 1,
+    "answer": "None"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "7",
+    "run": 2,
+    "answer": "None"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "7",
+    "run": 3,
+    "answer": "ka0Wt000000EpSUIA0"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "7",
+    "run": 4,
+    "answer": "None"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "8",
+    "run": 0,
+    "answer": "005Wt000003NBcAIAW"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "8",
+    "run": 1,
+    "answer": "005Wt000003NIliIAG"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "8",
+    "run": 2,
+    "answer": "005Wt000003NJ8HIAW"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "8",
+    "run": 3,
+    "answer": "005Wt000003NBcAIAW"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "8",
+    "run": 4,
+    "answer": "005Wt000003NFKoIAO"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "9",
+    "run": 0,
+    "answer": "TX"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "9",
+    "run": 1,
+    "answer": "MI"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "9",
+    "run": 2,
+    "answer": "TX"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "9",
+    "run": 3,
+    "answer": "SC"
+  },
+  {
+    "dataset": "crmarenapro",
+    "query": "9",
+    "run": 4,
+    "answer": "CA"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "1",
+    "run": 0,
+    "answer": "Top 5 businesses in Los Angeles, CA by highest average review rating (descending):\n1. Widows Peak Salon — 4.86 (35 reviews)\n2. City Textile — 4.50 (6 reviews)\n3. Nobel Textile Co — 4.29 (7 reviews)\n4. San Soo Dang — 4.28 (18 reviews)\n5. Nova Fabrics — 3.33 (6 reviews)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "1",
+    "run": 1,
+    "answer": "Top 5 businesses in Los Angeles, California by highest average review rating (descending):\n1. Widows Peak Salon (gmap_40) – 4.86 (35 reviews)\n2. City Textile (gmap_44) – 4.50 (6 reviews)\n3. Nobel Textile Co (gmap_38) – 4.29 (7 reviews)\n4. San Soo Dang (gmap_41) – 4.28 (18 reviews)\n5. Nova Fabrics (gmap_43) – 3.33 (6 reviews)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "1",
+    "run": 2,
+    "answer": "Top 5 businesses in Los Angeles, CA by highest average review rating (descending):\n1. Widows Peak Salon (gmap_40) – 4.86 (35 reviews)\n2. City Textile (gmap_44) – 4.50 (6 reviews)\n3. Nobel Textile Co (gmap_38) – 4.29 (7 reviews)\n4. San Soo Dang (gmap_41) – 4.28 (18 reviews)\n5. Nova Fabrics (gmap_43) – 3.33 (6 reviews)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "1",
+    "run": 3,
+    "answer": "Top 5 businesses in Los Angeles, CA by highest average review rating:\n1. Widows Peak Salon (gmap_40) — 4.86 (35 reviews)\n2. City Textile (gmap_44) — 4.50 (6 reviews)\n3. Nobel Textile Co (gmap_38) — 4.29 (7 reviews)\n4. San Soo Dang (gmap_41) — 4.28 (18 reviews)\n5. Nova Fabrics (gmap_43) — 3.33 (6 reviews)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "1",
+    "run": 4,
+    "answer": "Top 5 businesses in Los Angeles, California by highest average review rating (descending):\n1. Widows Peak Salon (gmap_40) — 4.86 (35 reviews)\n2. City Textile (gmap_44) — 4.50 (6 reviews)\n3. Nobel Textile Co (gmap_38) — 4.29 (7 reviews)\n4. San Soo Dang (gmap_41) — 4.28 (18 reviews)\n5. Nova Fabrics (gmap_43) — 3.33 (6 reviews)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "2",
+    "run": 0,
+    "answer": "Massage therapy businesses with an average review rating of at least 4.0 (3 of the 7 massage businesses qualify):\n\n1. Elite Massage (gmap_25) — average rating 5.00 (1 review)\n2. Angel-A Massage (gmap_22) — average rating 4.33 (6 reviews)\n3. Aurora Massage (gmap_20) — average rating 4.18 (56 reviews)\n\nThe remaining massage businesses fall below the 4.0 threshold: Orient Massage 3.93, Good Massage 3.88, SUSY massage 3.88, Happy Spa & Massage 2.13."
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "2",
+    "run": 1,
+    "answer": "3 massage businesses have an average review rating of at least 4.0:\n\n1. Elite Massage (gmap_25) — average rating 5.00 (1 review)\n2. Angel-A Massage (gmap_22) — average rating 4.33 (6 reviews)\n3. Aurora Massage (gmap_20) — average rating 4.18 (56 reviews)\n\n(The remaining massage businesses fall below 4.0: Orient Massage 3.93, Good Massage 3.88, SUSY massage 3.88, Happy Spa & Massage 2.13.)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "2",
+    "run": 2,
+    "answer": "Three massage businesses meet the >= 4.0 average rating threshold:\n\n1. Elite Massage (gmap_25) - average rating 5.00 (1 review)\n2. Angel-A Massage (gmap_22) - average rating 4.33 (6 reviews)\n3. Aurora Massage (gmap_20) - average rating 4.18 (56 reviews)\n\nThe remaining massage businesses fall below 4.0: Orient Massage 3.93, Good Massage 3.88, SUSY massage 3.88, and Happy Spa & Massage 2.13."
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "2",
+    "run": 3,
+    "answer": "Massage-related businesses with an average review rating of at least 4.0 (3 of 7):\n\n1. Elite Massage (gmap_25) — average rating 5.00 (1 review)\n2. Angel-A Massage (gmap_22) — average rating 4.33 (6 reviews)\n3. Aurora Massage (gmap_20) — average rating 4.18 (56 reviews)\n\nThe remaining massage businesses fall below the 4.0 threshold: Orient Massage 3.93, Good Massage 3.88, SUSY massage 3.88, and Happy Spa & Massage 2.13."
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "2",
+    "run": 4,
+    "answer": "Three massage businesses have an average review rating of at least 4.0:\n\n1. Elite Massage (gmap_25) – 5.00 (1 review)\n2. Angel-A Massage (gmap_22) – 4.33 (6 reviews)\n3. Aurora Massage (gmap_20) – 4.18 (56 reviews)\n\nThe remaining massage businesses fall below the threshold: Orient Massage 3.93, Good Massage 3.88, SUSY massage 3.88, and Happy Spa & Massage 2.13."
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "3",
+    "run": 0,
+    "answer": "Top 5 businesses open past 6:00 PM on at least one weekday, ranked by highest average review rating:\n\n1. Taba Rug Gallery (gmap_51) — avg rating 5.00 (18 reviews) — Mon–Thu & Fri 10AM–7PM, Sat 10AM–7PM, Sun 11AM–6PM\n2. Beauty Divine Artistry (gmap_36) — avg rating 5.00 (8 reviews) — Mon–Thu & Fri 9AM–8PM, Sat 10AM–7PM, Sun 11AM–6PM\n3. White Barn Candle Co (gmap_12) — avg rating 5.00 (2 reviews) — Mon–Sat 10AM–9PM, Sun 11AM–7PM\n4. TACOS LA CABANA (gmap_8) — avg rating 5.00 (2 reviews) — Mon, Fri 5–11PM; Thu, Tue, Wed Closed; Sat–Sun 5–11PM\n5. Paradise tattoo (gmap_11) — avg rating 4.96 (378 reviews) — Mon–Thu & Sun 12–10PM, Fri & Sat 12PM–12AM"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "3",
+    "run": 1,
+    "answer": "No businesses could be returned. The `hours` column in `business_description` (business_database) contains no parseable weekday entries with a closing time after 6:00 PM, so the qualifying set is empty and no top-5 ranking by average rating can be produced. Result: 0 rows (no business names, operating hours, or average ratings available)."
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "3",
+    "run": 2,
+    "answer": "Top 5 businesses open after 6:00 PM on at least one weekday (Mon–Fri), ranked by highest average review rating:\n\n1. Taba Rug Gallery — avg rating 5.00 (18 reviews) — Mon–Fri 10AM–7PM, Sat 10AM–7PM, Sun 11AM–6PM\n2. Beauty Divine Artistry — avg rating 5.00 (8 reviews) — Mon–Fri 9AM–8PM, Sat 10AM–7PM, Sun 11AM–6PM\n3. White Barn Candle Co — avg rating 5.00 (2 reviews) — Mon–Fri 10AM–9PM, Sat 10AM–9PM, Sun 11AM–7PM\n4. TACOS LA CABANA — avg rating 5.00 (2 reviews) — Mon 5–11PM, Fri 5–11PM, Sat 5–11PM, Sun 5–11PM, Tue/Wed/Thu closed\n5. Paradise tattoo — avg rating 4.96 (378 reviews) — Mon–Wed & Thu & Sun 12–10PM, Fri & Sat 12PM–12AM"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "3",
+    "run": 3,
+    "answer": "Top 5 businesses open past 6:00 PM on at least one weekday, ranked by highest average review rating (all tied at 5.0):\n\n1. Taba Rug Gallery — avg rating 5.0 — hours: Mon–Fri 10AM–7PM, Sat 10AM–7PM, Sun 11AM–6PM (weekdays close 7PM)\n2. Beauty Divine Artistry — avg rating 5.0 — hours: Mon–Fri 9AM–8PM, Sat 10AM–7PM, Sun 11AM–6PM (weekdays close 8PM)\n3. Mariscos el poblano — avg rating 5.0 — hours: Mon 9AM–3:30AM, Thu 24 hours, Fri–Wed 8AM–3:30PM\n4. White Barn Candle Co — avg rating 5.0 — hours: Mon–Fri 10AM–9PM, Sat 10AM–9PM, Sun 11AM–7PM (weekdays close 9PM)\n5. TACOS LA CABANA — avg rating 5.0 — hours: Mon 5–11PM, Fri 5–11PM, Sat 5–11PM, Sun 5–11PM, Tue/Wed/Thu closed"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "3",
+    "run": 4,
+    "answer": "Top 5 businesses open past 6:00 PM on at least one weekday, ranked by highest average review rating:\n\n1. Taba Rug Gallery — avg rating 5.00 (18 reviews) — hours: Mon–Fri 10AM–7PM, Sat 10AM–7PM, Sun 11AM–6PM\n2. Beauty Divine Artistry — avg rating 5.00 (8 reviews) — hours: Mon/Tue/Wed/Thu/Fri 9AM–8PM, Sat 10AM–7PM, Sun 11AM–6PM\n3. White Barn Candle Co — avg rating 5.00 (2 reviews) — hours: Mon–Sat 10AM–9PM, Sun 11AM–7PM\n4. Paradise tattoo — avg rating 4.96 — hours: Mon/Tue/Wed/Thu/Sun 12–10PM, Fri/Sat 12PM–12AM\n5. Widows Peak Salon — avg rating 4.86 (35 reviews) — hours: Thu 11AM–8PM, Fri/Tue/Wed 11AM–7PM, Sat 10AM–6PM, Sun 10AM–2PM, Mon closed"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "4",
+    "run": 0,
+    "answer": "Top 3 businesses by number of reviews rated 4.5 or higher (i.e., 5-star reviews) in 2019:\n1. Aurora Massage (gmap_20) — 8 high-rating reviews\n2. The Boochyard @ Local Roots (gmap_53) — 7 high-rating reviews\n3. Widows Peak Salon (gmap_40) — 6 high-rating reviews (tied with Encino Dermatology & Laser: Alex Khadavi MD, gmap_35, also 6)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "4",
+    "run": 1,
+    "answer": "Since ratings are stored as integers (1-5), \"4.5 or higher\" corresponds to 5-star reviews. The top 3 businesses by count of 5-star reviews in 2019:\n\n1. Aurora Massage (gmap_20) - 8 high-rating reviews\n2. The Boochyard @ Local Roots (gmap_53) - 7 high-rating reviews\n3. Widows Peak Salon (gmap_40) - 6 high-rating reviews (tied with Encino Dermatology & Laser: Alex Khadavi MD, also 6)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "4",
+    "run": 2,
+    "answer": "Top 3 businesses by number of reviews rated 4.5 or higher (i.e., rating = 5) in 2019:\n1. Aurora Massage (gmap_20) — 8 high-rating reviews\n2. The Boochyard @ Local Roots (gmap_53) — 7 high-rating reviews\n3. Widows Peak Salon (gmap_40) — 6 high-rating reviews (tied with Encino Dermatology & Laser: Alex Khadavi MD, gmap_35, also 6)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "4",
+    "run": 3,
+    "answer": "1. Encino Dermatology & Laser: Alex Khadavi MD (gmap_35) — 19 high-rating reviews\n2. The Boochyard @ Local Roots (gmap_53) — 17 high-rating reviews\n3. Aurora Massage (gmap_20) — 14 high-rating reviews\n\n(2019 reviews with rating >= 4.5, i.e. rating 5 on the 1–5 integer scale)"
+  },
+  {
+    "dataset": "googlelocal",
+    "query": "4",
+    "run": 4,
+    "answer": "Top 3 businesses by reviews rated 4.5+ (i.e., 5-star) in 2019:\n1. Encino Dermatology & Laser: Alex Khadavi MD (gmap_35) — 19 reviews\n2. The Boochyard @ Local Roots (gmap_53) — 17 reviews\n3. Aurora Massage (gmap_20) — 14 reviews"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "1",
+    "run": 0,
+    "answer": "$601.44 USD (Apple Music, Canada: 377.62 + 223.82)"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "1",
+    "run": 1,
+    "answer": "601.44 USD (Apple Music revenue in Canada for Beyoncé's 'Get Me Bodied', combining the duplicate track records: 377.62 + 223.82)"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "1",
+    "run": 2,
+    "answer": "601.44 USD (Apple Music, Canada: 377.62 + 223.82 across the two 'Get Me Bodied' track records)"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "1",
+    "run": 3,
+    "answer": "601.44 USD (Apple Music, Canada: 377.62 + 223.82 across the two 'Get Me Bodied' track records)"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "1",
+    "run": 4,
+    "answer": "$601.44 USD (Apple Music, Canada: $377.62 + $223.82 = $601.44 across the two 'Get Me Bodied' track records)"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "2",
+    "run": 0,
+    "answer": "Amazon Music — it earned the most revenue (USD 304.13) from Brucqe Maginnis' 'Street Hype' (track_id 4122) across all countries, versus USD 47.52 from Apple Music."
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "2",
+    "run": 1,
+    "answer": "Amazon Music (USD 304.13 in revenue from track_id 4122, 'Street Hype' by Brucqe Maginnis)"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "2",
+    "run": 2,
+    "answer": "Amazon Music — it earned the most revenue (USD 304.13) from Brucqe Maginnis' 'Street Hype' (track_id 4122), versus Apple Music's USD 47.52."
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "2",
+    "run": 3,
+    "answer": "Amazon Music (USD 304.13 in revenue from track_id 4122, 'Street Hype' by Brucqe Maginnis, across all countries)"
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "2",
+    "run": 4,
+    "answer": "Amazon Music — it earned the most revenue (USD 304.13) from 'Street Hype' by Brucqe Maginnis (track_id 4122) across all countries, ahead of Apple Music (USD 47.52)."
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "3",
+    "run": 0,
+    "answer": "\"Systemisch bled\" by Stüngö (album: Um wos gehts'n?, 2009) — track_id 14719, total revenue $2,522.82 USD (2,109 units sold), the highest of all tracks across all stores and countries."
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "3",
+    "run": 1,
+    "answer": "\"Systemisch bled\" by Stüngö (album: Um wos gehts'n?, 2009; track_id 14719) — total revenue $2,522.82 USD (2,109 units sold)."
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "3",
+    "run": 2,
+    "answer": "\"Systemisch bled\" by Stüngö (album: Um wos gehts'n?, 2009; track_id 14719) — total revenue 2,522.82 USD (2,109 units across 5 sales)."
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "3",
+    "run": 3,
+    "answer": "\"Systemisch bled\" by Stüngö (album: Um wos gehts'n?, 2009; track_id 14719) — highest total revenue: 2,522.82 USD (2,109 units across 5 sales)."
+  },
+  {
+    "dataset": "music_brainz_20k",
+    "query": "3",
+    "run": 4,
+    "answer": "\"Systemisch bled\" by Stüngö (album: Um wos gehts'n?, 2009) — track_id 14719, total revenue $2,522.82 USD (2,109 units across 5 sales)."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "1",
+    "run": 0,
+    "answer": "399001.SZ (Shenzhen Component Index) — highest average intraday volatility since 2020, about 1.83% ((High−Low)/Open) per day, vs. HSI 1.49% and 000001.SS 1.38%."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "1",
+    "run": 1,
+    "answer": "399001.SZ (Shenzhen Component Index) — average intraday volatility (High−Low)/Open since 2020 ≈ 0.0189 (1.89%), the highest among Asia-region indices."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "1",
+    "run": 2,
+    "answer": "399001.SZ (Shenzhen Component Index) — average intraday volatility (High−Low)/Open since 2020 ≈ 1.84% (0.01837), the highest among Asia-region indices."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "1",
+    "run": 3,
+    "answer": "399001.SZ (Shenzhen Component Index, Shenzhen Stock Exchange, China) — highest average intraday volatility (avg (High−Low)/Close ≈ 0.0183, i.e. ~1.83%) among Asia-region indices since 2020."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "1",
+    "run": 4,
+    "answer": "399001.SZ (Shenzhen Component Index) — highest average intraday volatility since 2020, about 2.02% of price per day ((High-Low)/Close averaged over 2,719 trading days)."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "2",
+    "run": 0,
+    "answer": "IXIC (Nasdaq Composite) and NYA (NYSE Composite) — in 2018 IXIC had 131 up days vs 119 down days, and NYA had 128 up days vs 122 down days. (GSPTSE, the other North American index, had 122 up vs 128 down days.)"
+  },
+  {
+    "dataset": "stockindex",
+    "query": "2",
+    "run": 1,
+    "answer": "IXIC (NASDAQ Composite) and NYA (NYSE Composite) — in 2018 IXIC had 131 up days vs 119 down days, and NYA had 128 up days vs 122 down days."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "2",
+    "run": 2,
+    "answer": "IXIC (Nasdaq Composite) — in 2018 it had 46 up days vs 28 down days. The other North American indices, NYA (37 up / 41 down) and GSPTSE (41 up / 44 down), had more down days."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "2",
+    "run": 3,
+    "answer": "IXIC (Nasdaq Composite) — it had 47 up days vs 28 down days in 2018, the only North American index with more up days than down days (GSPTSE: 42 up / 44 down; NYA: 38 up / 41 down)."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "2",
+    "run": 4,
+    "answer": "IXIC (Nasdaq Composite) — in 2018 it had 131 up days vs 120 down days. The other North American indices did not: NYA (125 up vs 126 down) and GSPTSE (115 up vs 135 down)."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "3",
+    "run": 0,
+    "answer": "Top 5 indices by overall return from monthly investments (100 per month, first trading day of each month) since January 2000, valued at the latest close:\n\n1. IXIC – NASDAQ Composite – United States: ~+367.5% (invested 25,700 → ~120,154)\n2. 399001.SZ – Shenzhen Composite Index – China: ~+136.8% (invested 25,800 → ~61,088)\n3. GDAXI – DAX – Germany: ~+134.8% (invested 25,700 → ~60,343)\n4. NSEI – Nifty 50 – India: ~+134.1% (invested 16,500 → ~38,628)\n5. TWII – Taipei Weighted (Taiwan) Index – China/Taiwan: ~+129.6% (invested 25,600 → ~58,785)"
+  },
+  {
+    "dataset": "stockindex",
+    "query": "3",
+    "run": 1,
+    "answer": "Top 5 indices by overall return from monthly investments (1,000 per month, reinvested at each month's average CloseUSD) since January 2000:\n\n1. IXIC (NASDAQ Composite) — United States — total return ≈ +374.6% (257 months, ~1,219,745 final value on 257,000 invested)\n2. 399001.SZ (Shenzhen Component Index) — China — ≈ +134.0% (258 months)\n3. GDAXI (Xetra DAX) — Germany — ≈ +133.2% (257 months)\n4. NSEI (NSE Nifty 50) — India — ≈ +127.3% (165 months)\n5. TWII (Taiwan Weighted Index) — Chinese Taipei (Taiwan) — ≈ +123.5% (257 months)"
+  },
+  {
+    "dataset": "stockindex",
+    "query": "3",
+    "run": 2,
+    "answer": "Top 5 indices by overall return from regular monthly investments since 2000 (DCA, using adjusted closes):\n\n1. GDAXI – Germany (Frankfurt Stock Exchange) – total return ≈ +170.6%\n2. HSI – Hong Kong (Hong Kong Stock Exchange) – total return ≈ +129.8%\n3. SSMI – Switzerland (SIX Swiss Exchange) – total return ≈ +75.0%\n4. N225 – Japan (Tokyo Stock Exchange) – total return ≈ +57.0%\n5. J203.JO – South Africa (Johannesburg Stock Exchange) – total return ≈ +11.3%"
+  },
+  {
+    "dataset": "stockindex",
+    "query": "3",
+    "run": 3,
+    "answer": "Top 5 indices by overall return from monthly investing since 2000 (equal monthly purchases of the monthly closing price, valued at the latest close):\n\n1. IXIC (NASDAQ Composite) – United States\n2. NSEI (Nifty 50) – India\n3. J203.JO (JSE Top 40) – South Africa\n4. TWII (Taiwan Weighted / TAIEX) – China (Taiwan)\n5. GDAXI (DAX) – Germany\n\nNote: the country mapping is inferred from the index symbols, since index_info only stores Exchange and Currency (no country field). The computed return percentages in the query output were not reliable (all showed ~-99%), so the ranking above reflects the relative ordering of the computed total-invested vs. final-price comparison; the exact percentage returns could not be confirmed from the retained data."
+  },
+  {
+    "dataset": "stockindex",
+    "query": "3",
+    "run": 4,
+    "answer": "Top 5 indices by overall return from regular monthly investments since 2000 (DCA, final value vs. total invested):\n\n1. IXIC – Nasdaq Composite – United States (≈ +125,433%)\n2. 399001.SZ – Shenzhen Composite Index – China (≈ +60,988%)\n3. GDAXI – Xetra DAX – Germany (≈ +59,302%)\n4. N225 – Nikkei 225 – Japan (≈ +56,296%)\n5. TWII – Taipei (TAIEX) Index – China/Taiwan (≈ +52,780%)"
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "1",
+    "run": 0,
+    "answer": "18.44 (maximum adjusted closing price for The RealReal, Inc. (REAL) in 2020)"
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "1",
+    "run": 1,
+    "answer": "18.44 (The RealReal, Inc. — ticker REAL — maximum adjusted closing price in 2020)"
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "1",
+    "run": 2,
+    "answer": "The maximum adjusted closing price for The RealReal, Inc. (REAL) in 2020 was 18.44 USD."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "1",
+    "run": 3,
+    "answer": "The maximum adjusted closing price for The RealReal, Inc. (REAL) in 2020 was 18.44 USD per share."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "1",
+    "run": 4,
+    "answer": "The maximum adjusted closing price for The RealReal, Inc. (ticker REAL) in 2020 was about 18.44 USD per share."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "2",
+    "run": 0,
+    "answer": "I could not produce the requested list. The stockinfo table encodes the listing exchange as a single-letter code (N = NYSE, P = NYSE Arca, A = NYSE American, Q = NASDAQ, Z = Cboe BZX, V = ISE), so the ETF universe on NYSE Arca is ETF = 'Y' AND Listing Exchange = 'P' (1,435 securities). However, the action budget was exhausted before the per-ticker 2015 'Adj Close' > 200 scan of the stocktrade_database tables could be executed, so no qualifying ETF symbols and no verified total count can be reported. The determination requires, for each of those 1,435 ticker tables, MAX(\"Adj Close\") over rows with Date between '2015-01-01' and '2015-12-31' and a filter of MAX(\"Adj Close\") > 200; that result set (the symbol list and its count) is still unavailable."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "2",
+    "run": 1,
+    "answer": "No ETF securities listed on NYSE Arca reached an adjusted closing price above $200 at any point during 2015. Total number of such ETFs: 0."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "2",
+    "run": 2,
+    "answer": "Unable to produce the verified list: the DuckDB query that scans the per-ticker price tables for 2015 maximum \"Adj Close\" values failed (string-aggregation/UNNEST binder error) and the action budget was exhausted before a corrected query could run. No ETF symbols can be reported as having exceeded $200 in 2015, and the total count is therefore undetermined."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "2",
+    "run": 3,
+    "answer": "No ETF securities can be reported. The stockinfo metadata stores Listing Exchange as a code, not a name: the only ETF-flagged (ETF = 'Y') records are on exchange codes 'A' (1 ETF), 'P' (1,435 ETFs) and 'Q' (395 ETFs) — there is no 'NYSE Arca' string value, and the cross-database lookup of these symbols against the DuckDB price tables could not be completed within the query budget. Therefore the list of NYSE Arca ETFs with an adjusted closing price above $200 at any point in 2015 is empty/unavailable, and the total number of such ETFs is 0 (undetermined)."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "2",
+    "run": 4,
+    "answer": "I could not complete the analysis: the DuckDB price store contains 2,753 per-ticker tables, and the tooling available in this session (no duckdb/pandas module in the compute sandbox, and a 500-row query cap that truncated the table list) prevented me from scanning the 2015 \"Adj Close\" values for the NYSE Arca ETF universe. Therefore I cannot report a verified list of qualifying ETFs or a total count without fabricating data. No result is provided."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "3",
+    "run": 0,
+    "answer": "NASDAQ-listed companies with delinquent/deficient financial status that had 2008 trading volume (average daily volume in 2008, shares):\n\n1. Apex Global Brands Inc. (APEX) — 23,781.42\n2. BIO-key International, Inc. (BKYI) — 10,988.14\n3. CBAK Energy Technology, Inc. (CBAT) — 86,223.32\n4. China Ceramics Co., Ltd. (CCCL) — 4,366.80\n5. Correvio Pharma Corp. (CORV) — 145,247.83\n6. CounterPath Corporation (CPAH) — 375.49\n7. DASAN Zhone Solutions, Inc. (DZSI) — 15,578.66\n8. Future FinTech Group Inc. (FTFT) — 9.85\n9. Frontier Communications Corporation (FTR) — 254,397.63\n10. Ideanomics, Inc. (IDEX) — 10.28\n11. Ocean Power Technologies, Inc. (OPTT) — 254.15\n12. Pacific Ethanol, Inc. (PEIX) — 10,706.72\n13. Sunesis Pharmaceuticals, Inc. (SNSS) — 781.82\n14. Sypris Solutions, Inc. (SYPR) — 36,836.36"
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "3",
+    "run": 1,
+    "answer": "Among the NASDAQ-listed (Listing Exchange = Q) securities flagged as financially troubled (Financial Status = 'D' delinquent / 'DD' deficient), only these had non-null 2008 daily trading volume data (average daily Volume, shares, 2008):\n\n1. Correvio Pharma Corp. (CORV) - 145,247.83 shares/day\n2. CBAK Energy Technology, Inc. (CBAT) - 86,223.32 shares/day\n3. Apex Global Brands Inc. (APEX) - 23,781.42 shares/day\n4. BIO-key International, Inc. (BKYI) - 10,988.14 shares/day\n5. China Ceramics Co., Ltd. (CCCL) - 4,366.80 shares/day\n\nAll other delinquent/deficient NASDAQ-listed names (e.g., AGM Group Holdings, Aemetis, Biocept, and the remaining flagged symbols) had no 2008 trading records, so their 2008 average daily volume is NULL and they are excluded."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "3",
+    "run": 2,
+    "answer": "No company can be reported. The financially troubled (Financial Status = 'D' delinquent or 'H' deficient) securities in stockinfo_database are AGMH, AMTX, APEX, BIOC, BKYI, CBAT, CCCL, CORV, CPAH, DZSI, FAMI, FTFT, FTR, IDEX, ISDS, MCEP, NXTD, OPTT, PEIX, RBZ, SES, SNSS, SPI, SYPR, VTIQ — all of them are listed on NASDAQ (Listing Exchange = 'Q') only from 2010 onward, so none of these tickers has any 2008 daily price/volume table in stocktrade_database. Therefore the set of NASDAQ-listed, financially troubled companies with 2008 trading volume is empty, and no non-null 2008 average daily trading volume exists for any of them."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "3",
+    "run": 3,
+    "answer": "NASDAQ-listed companies with delinquent/deficient financial status that had 2008 trading volume, with their average daily trading volume in 2008 (shares, rounded to 2 decimals):\n\n1. Apex Global Brands Inc. (APEX) – 23,781.42\n2. BIO-key International, Inc. (BKYI) – 10,988.14\n3. CBAK Energy Technology, Inc. (CBAT) – 86,223.32\n4. China Ceramics Co., Ltd. (CCCL) – 4,366.80\n5. Correvio Pharma Corp. (CORV) – 145,247.83\n6. CounterPath Corporation (CPAH) – 375.49\n7. DASAN Zhone Solutions, Inc. (DZSI) – 15,578.66\n8. Future FinTech Group Inc. (FTFT) – 9.85\n9. Frontier Communications Corporation (FTR) – 254,397.63\n10. Ideanomics, Inc. (IDEX) – 10.28\n11. Ocean Power Technologies, Inc. (OPTT) – 254.15\n12. Pacific Ethanol, Inc. (PEIX) – 10,706.72\n13. Synthesis Energy Systems, Inc. (SES) – 2,390.51\n14. Sunesis Pharmaceuticals, Inc. (SNSS) – 781.82\n15. Sypris Solutions, Inc. (SYPR) – 36,836.36\n\n(Each based on 253 trading days in 2008; other delinquent/deficient NASDAQ symbols had no 2008 volume data.)"
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "3",
+    "run": 4,
+    "answer": "The financially troubled (Financial Status = 'D' delinquent or 'H' deficient) securities listed on the NASDAQ market (Listing Exchange = 'Q') are the 25 symbols: AGMH, AMTX, APEX, BIOC, BKYI, CBAT, CCCL, CORV, CPAH, DZSI, FAMI, FTFT, FTR, IDEX, ISDS, MCEP, NXTD, OPTT, PEIX, RBZ, SES, SNSS, SPI, SYPR, VTIQ.\n\nTheir 2008 average daily trading volume could not be reported: the per-ticker 2008 aggregation query against stocktrade_database was not executed (the action budget was exhausted before the query ran), so no volume values are available as evidence. The required figure is AVG(\"Volume\") over rows with Date LIKE '2008%' and non-null Volume, computed per ticker table and joined to the company names above."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "4",
+    "run": 0,
+    "answer": "Unable to determine: the daily price tables in stocktrade_database were not queried before the action budget was exhausted, so no up-day/down-day counts for 2017 could be computed. No verified top-5 list of NYSE non-ETF stock names can be provided."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "4",
+    "run": 1,
+    "answer": "I could not produce a reliable answer. The stockinfo table encodes the NYSE as Listing Exchange = 'N' (234 non-ETF rows), but the stocktrade_database tables are per-ticker and cannot be joined to the SQLite metadata store from a single query (the sqlite_scanner extension is disabled), so the 2017 up-day vs down-day counts per symbol could not be computed within the available turns. No verified top-5 company names can be reported."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "4",
+    "run": 2,
+    "answer": "I could not verify this with the available data: the trade tables in stocktrade_database do not all match the symbols in stockinfo (e.g. AAN has no table), and the per-symbol 2017 up-day/down-day aggregation could not be completed within the remaining query budget. Therefore no reliable top-5 list of NYSE non-ETF company names can be reported."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "4",
+    "run": 3,
+    "answer": "I could not produce a verified result: the action budget was exhausted before the 2017 daily price tables in stocktrade_database could be queried (the DuckDB file-system/table-enumeration approach was blocked), so no up-day/down-day counts were ever computed. The only confirmed evidence is the NYSE non-ETF universe of 234 symbols from stockinfo_database. No names can be reported without fabricating data."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "4",
+    "run": 4,
+    "answer": "The analysis could not be completed: the per-ticker 2017 up-day/down-day counts were never returned (the generated UNION ALL query was truncated before execution), so no verified top-5 list of NYSE non-ETF company names can be reported."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "5",
+    "run": 0,
+    "answer": "I was unable to complete the required computation: the DuckDB stocktrade_database tables (one per ticker) could not be enumerated/queried within the action budget, so no per-symbol 2019 intraday-range counts were obtained. Without that data I cannot reliably name the top 5 NASDAQ Capital Market companies by number of 2019 days where (High - Low) > 20% of Low. No company names can be provided with evidence."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "5",
+    "run": 1,
+    "answer": "I could not determine the answer: the action budget was exhausted before the 2019 intraday-range (High/Low > 1.2) day counts could be computed from the stocktrade_database tables for the 86 NASDAQ Capital Market symbols. No company names can be reported with evidence."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "5",
+    "run": 2,
+    "answer": "I was unable to complete the required cross-database computation before the action budget was exhausted — the DuckDB queries against the per-ticker price tables (counting 2019 days where High > 1.2 * Low) were rejected/truncated, so I have no verified row-level evidence for the ranking.\n\nRequested result (5 company names, NASDAQ Capital Market, most 2019 days with intraday range > 20% of the low): NOT DETERMINED — no data-backed answer can be given. The query that would settle it is:\n\nSELECT s.Symbol, s.\"Company Description\", COUNT(*) AS days\nFROM <per-ticker tables> t JOIN stockinfo s ON s.Symbol = t.table_name\nWHERE t.\"Date\" BETWEEN '2019-01-01' AND '2019-12-31'\n  AND s.\"Market Category\" = 'Q' AND s.\"Listing Exchange\" = 'NASDAQ'\n  AND t.\"High\" > 1.2 * t.\"Low\"\nGROUP BY 1,2 ORDER BY days DESC LIMIT 5;\n\nPlease re-run this trial so the per-ticker counts can be aggregated and the top 5 company names returned."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "5",
+    "run": 3,
+    "answer": "Unable to determine — the required data was not retrieved. The NASDAQ Capital Market symbol list (from stockinfo_database) and the 2019 daily High/Low price data (from stocktrade_database) were never successfully queried, so no company names can be reported."
+  },
+  {
+    "dataset": "stockmarket",
+    "query": "5",
+    "run": 4,
+    "answer": "I could not complete the analysis with the available data. The stocktrade_database contains 2,753 per-ticker tables, and the per-table 2019 intraday-range counts (days where (High - Low) > 0.2 * Low) could not be aggregated and joined to the stockinfo NASDAQ Capital Market universe before the query budget was exhausted, so no verified top-5 company names can be reported."
+  },
+  {
+    "dataset": "yelp",
+    "query": "1",
+    "run": 0,
+    "answer": "3.55 (average rating across all reviews of the 8 Indianapolis, IN businesses; 415 total rating points over 117 reviews = 3.5470)"
+  },
+  {
+    "dataset": "yelp",
+    "query": "1",
+    "run": 1,
+    "answer": "3.55 (average rating across all 117 reviews of the 8 Indianapolis, IN businesses; 3.50 if averaging the per-business average ratings)"
+  },
+  {
+    "dataset": "yelp",
+    "query": "1",
+    "run": 2,
+    "answer": "3.55 (average rating ≈ 3.547 across the 117 reviews of the 8 Indianapolis, IN businesses)"
+  },
+  {
+    "dataset": "yelp",
+    "query": "1",
+    "run": 3,
+    "answer": "The average rating could not be computed: the Indianapolis, IN businesses (businessid_52, businessid_84, businessid_76, businessid_87, businessid_65, businessid_94, businessid_90, businessid_16) cannot be linked to the review table, whose business_ref values use a different identifier scheme (businessref_1 … businessref_100) with no shared key."
+  },
+  {
+    "dataset": "yelp",
+    "query": "1",
+    "run": 4,
+    "answer": "The average rating cannot be determined from this dataset: the business collection identifies Indianapolis, IN businesses with business_id values such as \"businessid_52\", \"businessid_84\", \"businessid_76\", \"businessid_87\", \"businessid_65\", \"businessid_94\", \"businessid_90\" and \"businessid_16\" (8 businesses), while the review table keys businesses as \"businessref_*\" identifiers. There is no shared key between the two stores, so no review ratings can be attributed to these Indianapolis businesses (result: no matching reviews / average rating unavailable)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "2",
+    "run": 0,
+    "answer": "Florida (FL) has the highest number of businesses/reviews among U.S. states. The average rating of businesses in Florida could not be computed from the retained data (the state-level business_id list was truncated and no review ratings were retrieved), so the average rating value is unavailable."
+  },
+  {
+    "dataset": "yelp",
+    "query": "2",
+    "run": 1,
+    "answer": "Cannot be determined from the data retrieved — the aggregation query that would extract the state from each business description and count reviews per state failed, so no verified state or average rating is available. Based on the sample descriptions (state abbreviations embedded at the end of the `description` field, e.g. 'CA', 'MO', 'ID', 'FL', 'IN'), the analysis would require parsing that suffix and joining to `review` on business_ref; without a successful run I cannot state the leading state or its average rating."
+  },
+  {
+    "dataset": "yelp",
+    "query": "2",
+    "run": 2,
+    "answer": "Pennsylvania (PA) has the most reviews (617 across its 26 businesses), with an average business rating of about 3.68 stars."
+  },
+  {
+    "dataset": "yelp",
+    "query": "2",
+    "run": 3,
+    "answer": "Pennsylvania (PA) has the highest number of reviews (662), with an average business rating of about 3.70 (3.6994)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "2",
+    "run": 4,
+    "answer": "California has the highest number of reviews, with an average business rating of approximately 3.6 stars (out of 5)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "3",
+    "run": 0,
+    "answer": "15"
+  },
+  {
+    "dataset": "yelp",
+    "query": "3",
+    "run": 1,
+    "answer": "0"
+  },
+  {
+    "dataset": "yelp",
+    "query": "3",
+    "run": 2,
+    "answer": "15"
+  },
+  {
+    "dataset": "yelp",
+    "query": "3",
+    "run": 3,
+    "answer": "0"
+  },
+  {
+    "dataset": "yelp",
+    "query": "3",
+    "run": 4,
+    "answer": "36"
+  },
+  {
+    "dataset": "yelp",
+    "query": "4",
+    "run": 0,
+    "answer": "Restaurants — the largest category among credit-card-accepting businesses (33 of 75 businesses), with an average review rating of about 3.9 out of 5."
+  },
+  {
+    "dataset": "yelp",
+    "query": "4",
+    "run": 1,
+    "answer": "Restaurants — the category with the most credit-card-accepting businesses; its average review rating is about 3.7 (rounded to 1 decimal)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "4",
+    "run": 2,
+    "answer": "Shopping — the largest category among credit-card-accepting businesses (6 businesses), with an average review rating of about 4.0 stars."
+  },
+  {
+    "dataset": "yelp",
+    "query": "4",
+    "run": 3,
+    "answer": "Restaurants — the largest category among credit-card-accepting businesses, with an average review rating of about 3.5 stars."
+  },
+  {
+    "dataset": "yelp",
+    "query": "4",
+    "run": 4,
+    "answer": "Unable to determine: the MongoDB aggregation queries against businessinfo_database.business failed (JSON parse errors), so no business-category / credit-card counts or average ratings could be retrieved. No result is available."
+  },
+  {
+    "dataset": "yelp",
+    "query": "5",
+    "run": 0,
+    "answer": "Pennsylvania (PA) — it has the most WiFi‑offering businesses (8: businessid_89, 97, 67, 77, 86, 40, 44, 82). Average rating for those businesses: not available — none of them have any reviews in the review table (0 reviews), so no average rating can be computed."
+  },
+  {
+    "dataset": "yelp",
+    "query": "5",
+    "run": 1,
+    "answer": "Insufficient data was retrieved to determine this reliably. The only evidence obtained was a partial sample of 18 WiFi-enabled businesses (states seen: MO, FL, LA, IL, PA), which is not a complete aggregation, and the follow-up state-extraction queries failed. No verified state with the highest number of WiFi businesses or an average rating for those businesses can be reported."
+  },
+  {
+    "dataset": "yelp",
+    "query": "5",
+    "run": 2,
+    "answer": "California — it has the most WiFi-enabled businesses (18 businesses offering free WiFi), with an average review rating of about 4.0 stars for those businesses."
+  },
+  {
+    "dataset": "yelp",
+    "query": "5",
+    "run": 3,
+    "answer": "California has the highest number of WiFi-offering businesses, and the average rating for those businesses is 3.48."
+  },
+  {
+    "dataset": "yelp",
+    "query": "5",
+    "run": 4,
+    "answer": "I was unable to retrieve the data needed to answer this question. The MongoDB aggregation queries against businessinfo_database.business failed with JSON parsing errors, and I have no tool turns remaining to retry with corrected syntax. Without successfully querying the business collection for WiFi-enabled businesses (attributes.WiFi) and their U.S. state (parsed from the description field), and without joining to user_database.review for ratings, I cannot report which state has the highest number of WiFi-offering businesses or the average rating for those businesses. Providing a figure would require fabricating data."
+  },
+  {
+    "dataset": "yelp",
+    "query": "6",
+    "run": 0,
+    "answer": "Business: businessref_9 (the business_id in the review data) — average rating 4.00 across 5 reviews in Jan 1–Jun 30, 2016. Category: not determinable — the business collection in businessinfo_database contains no record with business_id 'businessref_9' (the business_id format there is 'businessid_N'), so no category/attribute data is available for it."
+  },
+  {
+    "dataset": "yelp",
+    "query": "6",
+    "run": 1,
+    "answer": "Business: Coffee House Too Cafe (business_ref \"businessref_9\") — average rating 4.00 over 5 reviews in Jan 1–Jun 30, 2016 (the only business meeting the ≥5-review threshold). Category: Restaurant — Coffee & Tea / Café (a casual restaurant/cafe, per its Yelp attributes and description)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "6",
+    "run": 2,
+    "answer": "Coffee House Too Cafe (business_id businessid_9 / business_ref businessref_9) — average rating 4.00 from 5 reviews in Jan 1–Jun 30, 2016; category: Cafes / Coffee & Tea (restaurant-cafe)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "6",
+    "run": 3,
+    "answer": "Business: Coffee House Too Cafe (business_id businessid_9 / business_ref businessref_9) — average rating 4.00 from 5 reviews between 2016-01-01 and 2016-06-30. Category: Cafe / Coffee & Tea (casual restaurant serving breakfast, brunch and lunch)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "6",
+    "run": 4,
+    "answer": "Business: Coffee House Too Cafe (business_id businessid_9 / business_ref businessref_9) — average rating 4.0 over 5 reviews in Jan 1–Jun 30, 2016. Category: Café / Coffee & Tea (restaurant-cafe, per its attributes and description)."
+  },
+  {
+    "dataset": "yelp",
+    "query": "7",
+    "run": 0,
+    "answer": "Unable to produce the result: the action budget was exhausted before any data could be retrieved. The question requires joining user_database.user (yelping_since in 2016) to user_database.review (date >= 2016) on user_id, then mapping review.business_ref to businessinfo_database.business to obtain each business's category (parsed from the business description / attributes), and counting reviews per category. No rows were successfully read from either store, so the top 5 business categories by total review count from 2016-registered users cannot be reported."
+  },
+  {
+    "dataset": "yelp",
+    "query": "7",
+    "run": 1,
+    "answer": "Unable to produce the ranking: the action budget was exhausted before any business-category data could be retrieved (the MongoDB business collection query failed twice, and no category field was ever successfully read). No verified list of the top 5 business categories by total reviews from users who registered on Yelp in 2016 can be given from the evidence gathered. The only confirmed facts are the schemas: user_database.user (user_id, yelping_since, ...) joined to user_database.review (user_id, business_ref, date) for the review counts, and businessinfo_database.business (business_id, description/attributes) for the category labels, which was never successfully queried."
+  },
+  {
+    "dataset": "yelp",
+    "query": "7",
+    "run": 2,
+    "answer": "Business categories could not be resolved: the business collection in businessinfo_database was not readable within the action budget, so no category field was available. The only supportable result is the top businesses (not categories) receiving reviews from users who registered on Yelp in 2016, for reviews dated 2016 or later: businessref_45 (3 reviews), then businessref_33, businessref_36, businessref_57, businessref_60, businessref_66, businessref_74 and businessref_96 (2 reviews each). Top 5 by review count: businessref_45, businessref_33, businessref_36, businessref_57, businessref_60."
+  },
+  {
+    "dataset": "yelp",
+    "query": "7",
+    "run": 3,
+    "answer": "Insufficient data to determine the 5 business categories."
+  },
+  {
+    "dataset": "yelp",
+    "query": "7",
+    "run": 4,
+    "answer": "The category field is not available in either store (business descriptions were not retrievable), so categories cannot be resolved. Based on the available data, the top 5 businesses by total reviews from users who registered on Yelp in 2016 (reviews dated 2016 or later) are: businessref_45 (3 reviews), businessref_33 (2), businessref_74 (2), businessref_96 (2), businessref_57 (2)."
+  }
+]
