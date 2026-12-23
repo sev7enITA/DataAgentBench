@@ -1,0 +1,94 @@
+{
+  "answer_tokens": 2500,
+  "catalog_engine_sources_sha256": "f998296dc6544cc0565b4d6cd8c711c5e267536fa43570a2186bc9aed8c794fa",
+  "catalog_release_sha256": {
+    "dispatch": "1ddb9143641b85223a665d97a2cc904ebc775b7764ea4cde4bb96dde4cf7495a",
+    "harvest": "310c0f2bdf48a3d1c8038f5ad345fd9d9d6fcd20fc40dc210616ac0cb6e35ff4",
+    "reclaims": "c144d365b8822bd27d2f40a4a66d7cffe026d17d533502447be5b0e5d75f116e",
+    "workorders": "c5c9c6df670f2d351474e46b5bb56a3aa58ffcda414a1bf363a135819d00e512"
+  },
+  "duckdb_version": "1.3.1",
+  "inputs": {
+    "dispatch": {
+      "description_sha256": "36ac9a20e5ee643cbc25ce2f1badc1c3944cf36c6705e98dff8dc94766330066",
+      "fixture_sha256": "30ceda06c32203fc4114f314d036cd28e102fa8d010d1817b78e7ac9f00ff6a2",
+      "question_sha256": "c3379dec36f91271e41c8a7ddf94963b52a32f0884e43ee0590f760c642b4af6"
+    },
+    "harvest": {
+      "description_sha256": "ccdc09ae92e12657fba19fa05490ef8bba802cf03af6c9e2ee09dec3ffb913ca",
+      "fixture_sha256": "6bb93fb014b8d9ab71b607ad23097bff49f1b3d689551d87e98795456f052dda",
+      "question_sha256": "75a9bf19bdf5e9ef2c79b79bc72eab2764128ab62b870d52443d67ac535882bc"
+    },
+    "reclaims": {
+      "description_sha256": "0981128e7aba0a08418427384233d3ac23e81d831c4923fb578d3482cf283874",
+      "fixture_sha256": "4db93dec017a5d01256cd6305face18339343abeff500c5361db89e89c00c393",
+      "question_sha256": "792d0e0d9b4877608fe7f0ae1f30ac638b2d761ff0c23e792eb14628c9bb79c7"
+    },
+    "workorders": {
+      "description_sha256": "f668786da3ba6ab7b25d3edfb454f630e3261fffaf3dbc6d134f2feabe532111",
+      "fixture_sha256": "abad608ed499b776079de635fd02cc7dd5e8061958e9a06af63a961905c1229f",
+      "question_sha256": "ec2098be2d4a0f00d1e0bf6d18a03a2dc3fd8547e26d48623d3d03fafd353733"
+    }
+  },
+  "lookup_tokens": 512,
+  "matched_seed_bases": [
+    20261222,
+    20261235
+  ],
+  "max_tool_turns": 12,
+  "model": "qwen4-35b-a3b-q4-k-m",
+  "model_repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+  "model_revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+  "ordering": "Latin rotation by task index plus seed index",
+  "reasoning_budget_per_call": 160,
+  "score_rule": "Exact integer; one answer per trial",
+  "seeds_increment_by_turn": true,
+  "source_sha256": {
+    "adapter.py": "0949f7f2614b0c717bfaf02714d305a209cec9d5330fa052b74bfcabca99dac7",
+    "compare_candidate.py": "5acb633cf1c83e9b7833c749c3a03a55291c0062f013af4ea5c2fa1a348e5fef",
+    "duckdb_v3.py": "7a4e78dc991822d51b8eeeec141bd89d9170069fa4b417ad5e5c3e0838fc6027",
+    "experiment_join_runner.py": "b77235e5b8d83495f691623700005650ac71b23189f876cb7f3819313846396f",
+    "fresh_join_qwen.py": "21b4c7b7ea1a1b4169762e40518bbb7e01aff1038a3309c39c358324649d3402",
+    "fresh_qwen.py": "4877317b598ac04a409378e3925f18ce2f38d6ae43c73ca7169f0ef01b259218",
+    "join_diagnostics.py": "ac3f9b39a828c8596237ffd78c9fe5ca8548cdda79a6672afed52d0756e16879",
+    "mongo_alias.py": "8ae2afdc7aebac3e16db58b1f96f075e9150056a832db89109f8397746a589c4",
+    "reference_batch.py": "58c5dbaa72d80ea803645c74f526f3e632208d8b7001f9d5bf338e693ca8e20f",
+    "run.py": "ccf2813d053ae59b789b6ddd77b07e88d2587f727a0390103c82998e2fb7ce96",
+    "run_candidate.py": "0eda9f0e4d6b7efdee722b4d9333628ddbce67ce886acc6ec338792e1add21d2",
+    "run_v2.py": "c9765bc04947d0511e297ebe0620cda7ebd0dfc79898cae313af32a17a3fa383",
+    "run_v3.py": "17bd44da202a8f7f7533e4f1c45b80204428a081f4f5595af422d4529cd3ef8e",
+    "test_mongo_alias.py": "c0ae26a95e9b758b0bf56bb954404318789b34469490e43db2bcc4538f65eefc"
+  },
+  "sqlite_version": "3.53.1",
+  "suite": "New two-store plan and join experiment v1",
+  "temperature": 0.1,
+  "tool_tokens": 950,
+  "variants_by_question": {
+    "dispatch": [
+      "combined",
+      "plan",
+      "join"
+    ],
+    "harvest": [
+      "combined",
+      "plan",
+      "join"
+    ],
+    "reclaims": [
+      "combined",
+      "plan",
+      "join"
+    ],
+    "workorders": [
+      "combined",
+      "plan",
+      "join"
+    ]
+  },
+  "weight_sha256_by_shard": {
+    "1": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+    "2": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+    "3": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+  },
+  "workers": 8
+}

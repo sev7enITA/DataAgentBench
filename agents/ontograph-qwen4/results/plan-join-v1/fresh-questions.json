@@ -1,0 +1,841 @@
+{
+  "ablations": {
+    "join": {
+      "candidate_passes": 8,
+      "control_passes": 8,
+      "paired_gains": 0,
+      "paired_losses": 0,
+      "pairs": 8
+    },
+    "plan": {
+      "candidate_passes": 7,
+      "control_passes": 8,
+      "paired_gains": 0,
+      "paired_losses": 1,
+      "pairs": 8
+    }
+  },
+  "configuration_sha256": "5c8eb30f8fabc2de6108886da79944bb6e1755c10caa7df9a637191ecf09c7e7",
+  "episodes": [
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 1,
+          "catalog_queries": 2,
+          "completed": 1,
+          "data_queries": 1,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 1752,
+      "elapsed_seconds": 592.983,
+      "expected": 2159,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 13,
+      "numeric_answer": 2159,
+      "passed": true,
+      "prompt_tokens": 19632,
+      "question": "workorders",
+      "tool_turns": 12,
+      "trace_sha256": "0e7dbdaef151a12ba5abfd47830f48952ca4f00826e16a056b1e3aa655ed90de",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 1101,
+      "elapsed_seconds": 370.322,
+      "expected": 2159,
+      "extension": {
+        "analysis_plan_attempts": 1,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 0,
+      "model_calls": 8,
+      "numeric_answer": 2159,
+      "passed": true,
+      "prompt_tokens": 11249,
+      "question": "workorders",
+      "tool_turns": 7,
+      "trace_sha256": "9d8bfea1a63aea675d71938b4280a74c087753b0045b81a5dbdafe98a1e1bbac",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 1129,
+      "elapsed_seconds": 396.477,
+      "expected": 2159,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 9,
+      "numeric_answer": 2159,
+      "passed": true,
+      "prompt_tokens": 12621,
+      "question": "workorders",
+      "tool_turns": 8,
+      "trace_sha256": "c24d079b79ac83d48280c35f5c7536971805c703c2850b64bcfc085396ae89c7",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 1,
+          "catalog_queries": 2,
+          "completed": 1,
+          "data_queries": 1,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 2130,
+      "elapsed_seconds": 708.039,
+      "expected": 2159,
+      "extension": {
+        "analysis_plan_attempts": 1,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 0,
+      "model_calls": 12,
+      "numeric_answer": 2159,
+      "passed": true,
+      "prompt_tokens": 18553,
+      "question": "workorders",
+      "tool_turns": 11,
+      "trace_sha256": "e382d100140ca1fd588bfeab9b796ef2128935eb5fc193eed10de2b30078249b",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 1604,
+      "elapsed_seconds": 534.648,
+      "expected": 2159,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 12,
+      "numeric_answer": 2159,
+      "passed": true,
+      "prompt_tokens": 16924,
+      "question": "workorders",
+      "tool_turns": 11,
+      "trace_sha256": "023c4fa5380fc293bbf9b020900b90089803bf95528b3bf877163fd2c8150eb0",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 1477,
+      "elapsed_seconds": 484.25,
+      "expected": 2159,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 11,
+      "numeric_answer": 2159,
+      "passed": true,
+      "prompt_tokens": 13304,
+      "question": "workorders",
+      "tool_turns": 10,
+      "trace_sha256": "77adfbd4f7639ec40ec0885542287589cefeb6ac2636b701036ab103c54b36d4",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 2109,
+      "elapsed_seconds": 693.402,
+      "expected": 5120,
+      "extension": {
+        "analysis_plan_attempts": 2,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 0,
+      "model_calls": 10,
+      "numeric_answer": 5120,
+      "passed": true,
+      "prompt_tokens": 18764,
+      "question": "dispatch",
+      "tool_turns": 9,
+      "trace_sha256": "06aee95fd7681422b079f6ea9154dea10bb96615dd112f623b0879e7d37919b4",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 840,
+      "elapsed_seconds": 291.979,
+      "expected": 5120,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 8,
+      "numeric_answer": 5120,
+      "passed": true,
+      "prompt_tokens": 11830,
+      "question": "dispatch",
+      "tool_turns": 7,
+      "trace_sha256": "10d913f155e2ec2f98c0a2b3c55f9af6c05360e1c9e210a1f0c43dba91b57857",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 767,
+      "elapsed_seconds": 255.201,
+      "expected": 5120,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 7,
+      "numeric_answer": 5120,
+      "passed": true,
+      "prompt_tokens": 8671,
+      "question": "dispatch",
+      "tool_turns": 6,
+      "trace_sha256": "d53000fbed01147ff1e10cc906cf280d615cfba4e84cffd071209274fdf7c20d",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 1025,
+      "elapsed_seconds": 335.79,
+      "expected": 5120,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 8,
+      "numeric_answer": 5120,
+      "passed": true,
+      "prompt_tokens": 11655,
+      "question": "dispatch",
+      "tool_turns": 7,
+      "trace_sha256": "2f62d083ccfa9cc56a69afa031aad2ac0e469d796734122fb76bbc3cf45d2dc0",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 961,
+      "elapsed_seconds": 303.763,
+      "expected": 5120,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 8,
+      "numeric_answer": 5120,
+      "passed": true,
+      "prompt_tokens": 10209,
+      "question": "dispatch",
+      "tool_turns": 7,
+      "trace_sha256": "ce63365b58cb81e35ce9d8b319571b7bba7466ae678893c08becbc1707053ba8",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 1337,
+      "elapsed_seconds": 215.724,
+      "expected": 5120,
+      "extension": {
+        "analysis_plan_attempts": 2,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 1,
+      "model_calls": 9,
+      "numeric_answer": 5120,
+      "passed": true,
+      "prompt_tokens": 13989,
+      "question": "dispatch",
+      "tool_turns": 8,
+      "trace_sha256": "77555405a19fe458928a894a18d112a0b151c974000582ab6b00fabfa4e759d7",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 1542,
+      "elapsed_seconds": 244.822,
+      "expected": 656,
+      "extension": {},
+      "incomplete_attempts": 1,
+      "model_calls": 11,
+      "numeric_answer": 656,
+      "passed": true,
+      "prompt_tokens": 16200,
+      "question": "reclaims",
+      "tool_turns": 10,
+      "trace_sha256": "928b141a26ee81fb955d4ba4ec60e221510c5d48c2bcc53adf6a3e8989a39c06",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 1339,
+      "elapsed_seconds": 216.238,
+      "expected": 656,
+      "extension": {},
+      "incomplete_attempts": 1,
+      "model_calls": 9,
+      "numeric_answer": 656,
+      "passed": true,
+      "prompt_tokens": 11984,
+      "question": "reclaims",
+      "tool_turns": 8,
+      "trace_sha256": "673db8cae3ecdbbd64216982d9640f9f12f0d47e1810b93a3b7120ecbbc3028b",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 2323,
+      "elapsed_seconds": 341.046,
+      "expected": 656,
+      "extension": {
+        "analysis_plan_attempts": 2,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 1,
+      "model_calls": 13,
+      "numeric_answer": 0,
+      "passed": false,
+      "prompt_tokens": 24113,
+      "question": "reclaims",
+      "tool_turns": 12,
+      "trace_sha256": "e7d6137178c322f7628fae8dd2cff60304912d83e6e91f719a8688819707e53e",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 1093,
+      "elapsed_seconds": 181.469,
+      "expected": 656,
+      "extension": {},
+      "incomplete_attempts": 1,
+      "model_calls": 7,
+      "numeric_answer": 656,
+      "passed": true,
+      "prompt_tokens": 8912,
+      "question": "reclaims",
+      "tool_turns": 6,
+      "trace_sha256": "7eb6e890702c1798df16b7f548cda885833cea5ec226493d867c99cf2f10a9cd",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 1580,
+      "elapsed_seconds": 251.557,
+      "expected": 656,
+      "extension": {
+        "analysis_plan_attempts": 1,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 1,
+      "model_calls": 10,
+      "numeric_answer": 656,
+      "passed": true,
+      "prompt_tokens": 16406,
+      "question": "reclaims",
+      "tool_turns": 9,
+      "trace_sha256": "b824a962ca5adde3cb06bef2721e709ceabefbb5e3022d16809c9a5366ed897d",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 2065,
+      "elapsed_seconds": 312.278,
+      "expected": 656,
+      "extension": {},
+      "incomplete_attempts": 1,
+      "model_calls": 13,
+      "numeric_answer": 656,
+      "passed": true,
+      "prompt_tokens": 19683,
+      "question": "reclaims",
+      "tool_turns": 12,
+      "trace_sha256": "dcad3a64aa64a1e73d4f02bc771c98fa17514550fc1edf061f0d032110dcffa2",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 1,
+          "catalog_queries": 2,
+          "completed": 1,
+          "data_queries": 1,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 703,
+      "elapsed_seconds": 128.137,
+      "expected": 465,
+      "extension": {},
+      "incomplete_attempts": 1,
+      "model_calls": 6,
+      "numeric_answer": 465,
+      "passed": true,
+      "prompt_tokens": 6731,
+      "question": "harvest",
+      "tool_turns": 5,
+      "trace_sha256": "abbefe0a9465ff806e98994c877fa913720dd743e8a220503cf0bf4f62b350f1",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 781,
+      "elapsed_seconds": 111.55,
+      "expected": 465,
+      "extension": {
+        "analysis_plan_attempts": 1,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 0,
+      "model_calls": 8,
+      "numeric_answer": 465,
+      "passed": true,
+      "prompt_tokens": 11057,
+      "question": "harvest",
+      "tool_turns": 7,
+      "trace_sha256": "e6fc7786829db93997944c414ec3ae7b6124ec1d104a01b7bfe806d0e4433a26",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 1,
+          "catalog_queries": 2,
+          "completed": 1,
+          "data_queries": 1,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 1509,
+      "elapsed_seconds": 169.855,
+      "expected": 465,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 11,
+      "numeric_answer": 465,
+      "passed": true,
+      "prompt_tokens": 17950,
+      "question": "harvest",
+      "tool_turns": 10,
+      "trace_sha256": "46408de213a4ecf094cf652076526a1006118d4c623edaffdf8617ace3d0ea91",
+      "trial": 0
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "plan",
+      "completion_tokens": 864,
+      "elapsed_seconds": 116.778,
+      "expected": 465,
+      "extension": {
+        "analysis_plan_attempts": 1,
+        "analysis_plan_successes": 1
+      },
+      "incomplete_attempts": 0,
+      "model_calls": 8,
+      "numeric_answer": 465,
+      "passed": true,
+      "prompt_tokens": 11712,
+      "question": "harvest",
+      "tool_turns": 7,
+      "trace_sha256": "4e8bf557e02ff8fa884994959c076b23f7976d6d31de07e9645ee12e5c1ad190",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 1,
+          "catalog_queries": 2,
+          "completed": 1,
+          "data_queries": 1,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "join",
+      "completion_tokens": 797,
+      "elapsed_seconds": 106.525,
+      "expected": 465,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 6,
+      "numeric_answer": 465,
+      "passed": true,
+      "prompt_tokens": 7385,
+      "question": "harvest",
+      "tool_turns": 5,
+      "trace_sha256": "6e684e9a460b5854e6b4206897d5ca324ac2dcb3808abad40f91199d58b6da91",
+      "trial": 1
+    },
+    {
+      "actions": {
+        "mongo_aggregate_alias": {
+          "calls": 0,
+          "completed": 0,
+          "errors": 0,
+          "missing_result": 0
+        },
+        "reference_batch": {
+          "calls": 0,
+          "catalog_queries": 0,
+          "completed": 0,
+          "data_queries": 0,
+          "errors": 0,
+          "missing_result": 0
+        }
+      },
+      "arm": "combined",
+      "completion_tokens": 612,
+      "elapsed_seconds": 81.776,
+      "expected": 465,
+      "extension": {},
+      "incomplete_attempts": 0,
+      "model_calls": 6,
+      "numeric_answer": 465,
+      "passed": true,
+      "prompt_tokens": 6680,
+      "question": "harvest",
+      "tool_turns": 5,
+      "trace_sha256": "be71637aff3afd45ea6ba77534bfb696fa26f86ea077e9b73a51ce72bd21ba86",
+      "trial": 1
+    }
+  ],
+  "join_diagnostics": {
+    "paired_gains_with_signal": 0,
+    "paired_losses_with_signal": 0,
+    "trials_observing_missing_or_multiple_matches": 0,
+    "trials_with_successful_check": 0
+  },
+  "per_question": {
+    "dispatch": {
+      "combined": 2,
+      "join": 2,
+      "plan": 2
+    },
+    "harvest": {
+      "combined": 2,
+      "join": 2,
+      "plan": 2
+    },
+    "reclaims": {
+      "combined": 2,
+      "join": 2,
+      "plan": 1
+    },
+    "workorders": {
+      "combined": 2,
+      "join": 2,
+      "plan": 2
+    }
+  }
+}
